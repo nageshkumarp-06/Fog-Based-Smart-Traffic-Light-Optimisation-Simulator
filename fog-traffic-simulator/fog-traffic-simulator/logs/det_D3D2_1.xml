@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-05T12:23:36.945578+05:30 by Eclipse SUMO sumo 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\NAGESH KUMAR P\Documents\6th sem\cloud computing\fog-traffic-simulator\fog-traffic-simulator\fog-traffic-simulator\sumo_config\traffic.net.xml"/>
+        <route-files value="C:\Users\NAGESH KUMAR P\Documents\6th sem\cloud computing\fog-traffic-simulator\fog-traffic-simulator\fog-traffic-simulator\sumo_config\traffic.rou.xml"/>
+        <additional-files value="C:\Users\NAGESH KUMAR P\Documents\6th sem\cloud computing\fog-traffic-simulator\fog-traffic-simulator\fog-traffic-simulator\sumo_config\detectors.add.xml"/>
+    </input>
+
+    <output>
+        <summary-output value="C:\Users\NAGESH KUMAR P\Documents\6th sem\cloud computing\fog-traffic-simulator\fog-traffic-simulator\fog-traffic-simulator\logs\cloud_summary.xml"/>
+        <tripinfo-output value="C:\Users\NAGESH KUMAR P\Documents\6th sem\cloud computing\fog-traffic-simulator\fog-traffic-simulator\fog-traffic-simulator\logs\cloud_tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+        <step-length value="1.0"/>
+    </time>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+        <collision.action value="warn"/>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <no-warnings value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="50800"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e1_file.xsd">
+    <interval begin="0.00" end="18.00" id="det_D3D2_1" nVehContrib="2" flow="400.00" occupancy="9.52" speed="15.15" harmonicMeanSpeed="15.13" length="13.00" nVehEntered="2"/>
+</detector>

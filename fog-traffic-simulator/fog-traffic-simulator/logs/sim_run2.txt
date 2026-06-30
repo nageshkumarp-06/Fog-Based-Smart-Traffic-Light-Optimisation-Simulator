@@ -1,0 +1,1485 @@
+﻿.\venv\Scripts\python.
+exe : 2026-02-20 
+19:59:20,704 [INFO] ==
+======================
+======================
+==============
+At line:1 char:1
++ .\venv\Scripts\pytho
+n.exe 
+fog_simulator.py 
+--mode both 2>&1 | 
+Out-Fil ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (2026-02-20   
+  19:5...=========    
+======:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+2026-02-20 
+19:59:20,704 [INFO]   
+Starting simulation 
+ΓÇö MODE: CLOUD
+2026-02-20 
+19:59:20,704 [INFO] ==
+======================
+======================
+==============
+2026-02-20 
+19:59:21,315 [INFO] 
+[CLOUD] t=   30s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.57 m/s
+2026-02-20 
+19:59:21,865 [INFO] 
+[CLOUD] t=   60s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:21,953 [INFO] 
+[CLOUD] t=   90s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.48 m/s
+2026-02-20 
+19:59:22,275 [INFO] 
+[CLOUD] t=  120s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+19:59:22,357 [INFO] 
+[CLOUD] t=  150s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+19:59:22,683 [INFO] 
+[CLOUD] t=  180s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.19 m/s
+2026-02-20 
+19:59:22,776 [INFO] 
+[CLOUD] t=  210s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+19:59:23,428 [INFO] 
+[CLOUD] t=  240s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+19:59:23,508 [INFO] 
+[CLOUD] t=  270s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.52 m/s
+2026-02-20 
+19:59:23,943 [INFO] 
+[CLOUD] t=  300s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.15 m/s
+2026-02-20 
+19:59:24,034 [INFO] 
+[CLOUD] t=  330s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+19:59:24,475 [INFO] 
+[CLOUD] t=  360s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.40 m/s
+2026-02-20 
+19:59:24,577 [INFO] 
+[CLOUD] t=  390s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:25,063 [INFO] 
+[CLOUD] t=  420s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+19:59:25,157 [INFO] 
+[CLOUD] t=  450s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.05 m/s
+2026-02-20 
+19:59:25,834 [INFO] 
+[CLOUD] t=  480s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+19:59:25,907 [INFO] 
+[CLOUD] t=  510s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.78 m/s
+2026-02-20 
+19:59:26,519 [INFO] 
+[CLOUD] t=  540s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.54 m/s
+2026-02-20 
+19:59:26,602 [INFO] 
+[CLOUD] t=  570s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.25 m/s
+2026-02-20 
+19:59:27,180 [INFO] 
+[CLOUD] t=  600s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.27 m/s
+2026-02-20 
+19:59:27,257 [INFO] 
+[CLOUD] t=  630s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+19:59:27,875 [INFO] 
+[CLOUD] t=  660s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+19:59:28,037 [INFO] 
+[CLOUD] t=  690s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.48 m/s
+2026-02-20 
+19:59:28,354 [INFO] 
+[CLOUD] t=  720s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.09 m/s
+2026-02-20 
+19:59:28,436 [INFO] 
+[CLOUD] t=  750s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+19:59:29,113 [INFO] 
+[CLOUD] t=  780s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+19:59:29,213 [INFO] 
+[CLOUD] t=  810s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.95 m/s
+2026-02-20 
+19:59:29,812 [INFO] 
+[CLOUD] t=  840s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.69 m/s
+2026-02-20 
+19:59:29,960 [INFO] 
+[CLOUD] t=  870s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.05 m/s
+2026-02-20 
+19:59:30,546 [INFO] 
+[CLOUD] t=  900s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.17 m/s
+2026-02-20 
+19:59:30,674 [INFO] 
+[CLOUD] t=  930s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+19:59:31,316 [INFO] 
+[CLOUD] t=  960s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+19:59:31,396 [INFO] 
+[CLOUD] t=  990s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.59 m/s
+2026-02-20 
+19:59:31,889 [INFO] 
+[CLOUD] t= 1020s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.14 m/s
+2026-02-20 
+19:59:31,968 [INFO] 
+[CLOUD] t= 1050s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.08 m/s
+2026-02-20 
+19:59:32,491 [INFO] 
+[CLOUD] t= 1080s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.26 m/s
+2026-02-20 
+19:59:32,570 [INFO] 
+[CLOUD] t= 1110s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+19:59:33,122 [INFO] 
+[CLOUD] t= 1140s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+19:59:33,204 [INFO] 
+[CLOUD] t= 1170s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.35 m/s
+2026-02-20 
+19:59:33,816 [INFO] 
+[CLOUD] t= 1200s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.26 m/s
+2026-02-20 
+19:59:33,900 [INFO] 
+[CLOUD] t= 1230s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+19:59:34,352 [INFO] 
+[CLOUD] t= 1260s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+19:59:34,436 [INFO] 
+[CLOUD] t= 1290s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.85 m/s
+2026-02-20 
+19:59:34,808 [INFO] 
+[CLOUD] t= 1320s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+19:59:34,881 [INFO] 
+[CLOUD] t= 1350s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+19:59:35,373 [INFO] 
+[CLOUD] t= 1380s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.84 m/s
+2026-02-20 
+19:59:35,454 [INFO] 
+[CLOUD] t= 1410s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.04 m/s
+2026-02-20 
+19:59:35,935 [INFO] 
+[CLOUD] t= 1440s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+19:59:36,024 [INFO] 
+[CLOUD] t= 1470s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.23 m/s
+2026-02-20 
+19:59:36,592 [INFO] 
+[CLOUD] t= 1500s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.99 m/s
+2026-02-20 
+19:59:36,703 [INFO] 
+[CLOUD] t= 1530s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.25 m/s
+2026-02-20 
+19:59:37,040 [INFO] 
+[CLOUD] t= 1560s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.27 m/s
+2026-02-20 
+19:59:37,125 [INFO] 
+[CLOUD] t= 1590s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.43 m/s
+2026-02-20 
+19:59:37,501 [INFO] 
+[CLOUD] t= 1620s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.19 m/s
+2026-02-20 
+19:59:37,584 [INFO] 
+[CLOUD] t= 1650s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.41 m/s
+2026-02-20 
+19:59:37,988 [INFO] 
+[CLOUD] t= 1680s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+19:59:38,070 [INFO] 
+[CLOUD] t= 1710s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.56 m/s
+2026-02-20 
+19:59:38,574 [INFO] 
+[CLOUD] t= 1740s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.86 m/s
+2026-02-20 
+19:59:38,664 [INFO] 
+[CLOUD] t= 1770s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.73 m/s
+2026-02-20 
+19:59:39,297 [INFO] 
+[CLOUD] t= 1800s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.11 m/s
+2026-02-20 
+19:59:39,374 [INFO] 
+[CLOUD] t= 1830s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.17 m/s
+2026-02-20 
+19:59:40,032 [INFO] 
+[CLOUD] t= 1860s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:40,111 [INFO] 
+[CLOUD] t= 1890s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+19:59:40,666 [INFO] 
+[CLOUD] t= 1920s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.13 m/s
+2026-02-20 
+19:59:40,748 [INFO] 
+[CLOUD] t= 1950s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.29 m/s
+2026-02-20 
+19:59:41,302 [INFO] 
+[CLOUD] t= 1980s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+19:59:41,378 [INFO] 
+[CLOUD] t= 2010s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.82 m/s
+2026-02-20 
+19:59:41,799 [INFO] 
+[CLOUD] t= 2040s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.76 m/s
+2026-02-20 
+19:59:41,878 [INFO] 
+[CLOUD] t= 2070s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.33 m/s
+2026-02-20 
+19:59:42,180 [INFO] 
+[CLOUD] t= 2100s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.18 m/s
+2026-02-20 
+19:59:42,255 [INFO] 
+[CLOUD] t= 2130s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.35 m/s
+2026-02-20 
+19:59:42,555 [INFO] 
+[CLOUD] t= 2160s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.89 m/s
+2026-02-20 
+19:59:42,653 [INFO] 
+[CLOUD] t= 2190s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.12 m/s
+2026-02-20 
+19:59:43,150 [INFO] 
+[CLOUD] t= 2220s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+19:59:43,234 [INFO] 
+[CLOUD] t= 2250s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+19:59:43,635 [INFO] 
+[CLOUD] t= 2280s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.31 m/s
+2026-02-20 
+19:59:43,719 [INFO] 
+[CLOUD] t= 2310s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.38 m/s
+2026-02-20 
+19:59:44,369 [INFO] 
+[CLOUD] t= 2340s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+19:59:44,479 [INFO] 
+[CLOUD] t= 2370s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+19:59:44,972 [INFO] 
+[CLOUD] t= 2400s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.57 m/s
+2026-02-20 
+19:59:45,075 [INFO] 
+[CLOUD] t= 2430s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.87 m/s
+2026-02-20 
+19:59:45,402 [INFO] 
+[CLOUD] t= 2460s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.54 m/s
+2026-02-20 
+19:59:45,482 [INFO] 
+[CLOUD] t= 2490s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+19:59:45,946 [INFO] 
+[CLOUD] t= 2520s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.62 m/s
+2026-02-20 
+19:59:46,050 [INFO] 
+[CLOUD] t= 2550s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.13 m/s
+2026-02-20 
+19:59:46,346 [INFO] 
+[CLOUD] t= 2580s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.40 m/s
+2026-02-20 
+19:59:46,424 [INFO] 
+[CLOUD] t= 2610s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.92 m/s
+2026-02-20 
+19:59:46,712 [INFO] 
+[CLOUD] t= 2640s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.96 m/s
+2026-02-20 
+19:59:46,787 [INFO] 
+[CLOUD] t= 2670s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.47 m/s
+2026-02-20 
+19:59:47,376 [INFO] 
+[CLOUD] t= 2700s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+19:59:47,452 [INFO] 
+[CLOUD] t= 2730s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+19:59:48,027 [INFO] 
+[CLOUD] t= 2760s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.32 m/s
+2026-02-20 
+19:59:48,112 [INFO] 
+[CLOUD] t= 2790s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.67 m/s
+2026-02-20 
+19:59:48,745 [INFO] 
+[CLOUD] t= 2820s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+19:59:48,823 [INFO] 
+[CLOUD] t= 2850s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.56 m/s
+2026-02-20 
+19:59:49,187 [INFO] 
+[CLOUD] t= 2880s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.07 m/s
+2026-02-20 
+19:59:49,269 [INFO] 
+[CLOUD] t= 2910s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.86 m/s
+2026-02-20 
+19:59:49,814 [INFO] 
+[CLOUD] t= 2940s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+19:59:49,914 [INFO] 
+[CLOUD] t= 2970s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.42 m/s
+2026-02-20 
+19:59:50,273 [INFO] 
+[CLOUD] t= 3000s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.88 m/s
+2026-02-20 
+19:59:50,367 [INFO] 
+[CLOUD] t= 3030s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+19:59:50,916 [INFO] 
+[CLOUD] t= 3060s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+19:59:51,025 [INFO] 
+[CLOUD] t= 3090s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+19:59:51,418 [INFO] 
+[CLOUD] t= 3120s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.20 m/s
+2026-02-20 
+19:59:51,504 [INFO] 
+[CLOUD] t= 3150s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:51,989 [INFO] 
+[CLOUD] t= 3180s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.06 m/s
+2026-02-20 
+19:59:52,086 [INFO] 
+[CLOUD] t= 3210s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.38 m/s
+2026-02-20 
+19:59:52,659 [INFO] 
+[CLOUD] t= 3240s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+19:59:52,759 [INFO] 
+[CLOUD] t= 3270s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.58 m/s
+2026-02-20 
+19:59:53,386 [INFO] 
+[CLOUD] t= 3300s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.80 m/s
+2026-02-20 
+19:59:53,487 [INFO] 
+[CLOUD] t= 3330s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+19:59:53,923 [INFO] 
+[CLOUD] t= 3360s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+19:59:54,009 [INFO] 
+[CLOUD] t= 3390s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+19:59:54,344 [INFO] 
+[CLOUD] t= 3420s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.83 m/s
+2026-02-20 
+19:59:54,438 [INFO] 
+[CLOUD] t= 3450s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.83 m/s
+2026-02-20 
+19:59:54,722 [INFO] 
+[CLOUD] t= 3480s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.03 m/s
+2026-02-20 
+19:59:54,806 [INFO] 
+[CLOUD] t= 3510s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.53 m/s
+2026-02-20 
+19:59:55,270 [INFO] 
+[CLOUD] t= 3540s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.01 m/s
+2026-02-20 
+19:59:55,353 [INFO] 
+[CLOUD] t= 3570s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.77 m/s
+2026-02-20 
+19:59:55,676 [INFO] 
+[CLOUD] t= 3600s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.84 m/s
+2026-02-20 
+19:59:55,823 [INFO] 
+Simulation (cloud) 
+complete. Steps: 3600
+2026-02-20 
+19:59:55,825 [INFO] 
+Stats saved ΓåÆ C:\Use
+rs\nikitha\.gemini\ant
+igravity\scratch\fog-t
+raffic-simulator\logs\
+cloud_stats.csv
+--- Logging error ---
+Traceback (most 
+recent call last):
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\logging\__init__.py
+", line 1154, in emit
+    stream.write(msg 
++ self.terminator)
+    ~~~~~~~~~~~~^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\encodings\cp1252.py
+", line 19, in encode
+    return codecs.char
+map_encode(input,self.
+errors,encoding_table)
+[0]
+           ~~~~~~~~~~~
+~~~~~~~~~~^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\u2192' in position 
+43: character maps to 
+<undefined>
+Call stack:
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 287, in 
+<module>
+    main()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 279, in 
+main
+    sim.run()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 231, in run
+    self._save_logs()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 251, in 
+_save_logs
+    log.info(f"Stats 
+saved ΓåÆ {csv_path}")
+Message: 'Stats saved 
+ΓåÆ C:\\Users\\nikitha
+\\.gemini\\antigravity
+\\scratch\\fog-traffic
+-simulator\\logs\\clou
+d_stats.csv'
+Arguments: ()
+2026-02-20 
+19:59:55,839 [INFO] ==
+======================
+======================
+==============
+2026-02-20 
+19:59:55,839 [INFO]   
+Starting simulation 
+ΓÇö MODE: FOG
+2026-02-20 
+19:59:55,839 [INFO] ==
+======================
+======================
+==============
+2026-02-20 
+19:59:56,548 [INFO] 
+[FOG] t=   30s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.57 m/s
+2026-02-20 
+19:59:56,700 [INFO] 
+[FOG] t=   60s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:56,859 [INFO] 
+[FOG] t=   90s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.48 m/s
+2026-02-20 
+19:59:57,022 [INFO] 
+[FOG] t=  120s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+19:59:57,181 [INFO] 
+[FOG] t=  150s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+19:59:57,339 [INFO] 
+[FOG] t=  180s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.19 m/s
+2026-02-20 
+19:59:57,489 [INFO] 
+[FOG] t=  210s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+19:59:57,649 [INFO] 
+[FOG] t=  240s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+19:59:57,810 [INFO] 
+[FOG] t=  270s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.52 m/s
+2026-02-20 
+19:59:57,971 [INFO] 
+[FOG] t=  300s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.15 m/s
+2026-02-20 
+19:59:58,148 [INFO] 
+[FOG] t=  330s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+19:59:58,301 [INFO] 
+[FOG] t=  360s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.40 m/s
+2026-02-20 
+19:59:58,459 [INFO] 
+[FOG] t=  390s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+19:59:58,617 [INFO] 
+[FOG] t=  420s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+19:59:58,779 [INFO] 
+[FOG] t=  450s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.05 m/s
+2026-02-20 
+19:59:58,937 [INFO] 
+[FOG] t=  480s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+19:59:59,105 [INFO] 
+[FOG] t=  510s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.78 m/s
+2026-02-20 
+19:59:59,264 [INFO] 
+[FOG] t=  540s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.54 m/s
+2026-02-20 
+19:59:59,419 [INFO] 
+[FOG] t=  570s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.25 m/s
+2026-02-20 
+19:59:59,582 [INFO] 
+[FOG] t=  600s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.27 m/s
+2026-02-20 
+19:59:59,746 [INFO] 
+[FOG] t=  630s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+19:59:59,910 [INFO] 
+[FOG] t=  660s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+20:00:00,074 [INFO] 
+[FOG] t=  690s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.48 m/s
+2026-02-20 
+20:00:00,242 [INFO] 
+[FOG] t=  720s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.09 m/s
+2026-02-20 
+20:00:00,400 [INFO] 
+[FOG] t=  750s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.39 m/s
+2026-02-20 
+20:00:00,550 [INFO] 
+[FOG] t=  780s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+20:00:00,721 [INFO] 
+[FOG] t=  810s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.95 m/s
+2026-02-20 
+20:00:00,874 [INFO] 
+[FOG] t=  840s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.69 m/s
+2026-02-20 
+20:00:01,036 [INFO] 
+[FOG] t=  870s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.05 m/s
+2026-02-20 
+20:00:01,196 [INFO] 
+[FOG] t=  900s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.17 m/s
+2026-02-20 
+20:00:01,350 [INFO] 
+[FOG] t=  930s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+20:00:01,500 [INFO] 
+[FOG] t=  960s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+20:00:01,655 [INFO] 
+[FOG] t=  990s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.59 m/s
+2026-02-20 
+20:00:01,807 [INFO] 
+[FOG] t= 1020s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.14 m/s
+2026-02-20 
+20:00:01,959 [INFO] 
+[FOG] t= 1050s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.08 m/s
+2026-02-20 
+20:00:02,121 [INFO] 
+[FOG] t= 1080s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.26 m/s
+2026-02-20 
+20:00:02,283 [INFO] 
+[FOG] t= 1110s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.10 m/s
+2026-02-20 
+20:00:02,434 [INFO] 
+[FOG] t= 1140s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+20:00:02,608 [INFO] 
+[FOG] t= 1170s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.35 m/s
+2026-02-20 
+20:00:02,767 [INFO] 
+[FOG] t= 1200s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.26 m/s
+2026-02-20 
+20:00:02,922 [INFO] 
+[FOG] t= 1230s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+20:00:03,079 [INFO] 
+[FOG] t= 1260s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+20:00:03,240 [INFO] 
+[FOG] t= 1290s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.85 m/s
+2026-02-20 
+20:00:03,395 [INFO] 
+[FOG] t= 1320s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+20:00:03,552 [INFO] 
+[FOG] t= 1350s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+20:00:03,706 [INFO] 
+[FOG] t= 1380s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.84 m/s
+2026-02-20 
+20:00:03,872 [INFO] 
+[FOG] t= 1410s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.04 m/s
+2026-02-20 
+20:00:04,021 [INFO] 
+[FOG] t= 1440s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+20:00:04,184 [INFO] 
+[FOG] t= 1470s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.23 m/s
+2026-02-20 
+20:00:04,358 [INFO] 
+[FOG] t= 1500s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.99 m/s
+2026-02-20 
+20:00:04,508 [INFO] 
+[FOG] t= 1530s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.25 m/s
+2026-02-20 
+20:00:04,680 [INFO] 
+[FOG] t= 1560s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.27 m/s
+2026-02-20 
+20:00:04,836 [INFO] 
+[FOG] t= 1590s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.43 m/s
+2026-02-20 
+20:00:04,982 [INFO] 
+[FOG] t= 1620s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.19 m/s
+2026-02-20 
+20:00:05,153 [INFO] 
+[FOG] t= 1650s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.41 m/s
+2026-02-20 
+20:00:05,309 [INFO] 
+[FOG] t= 1680s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+20:00:05,466 [INFO] 
+[FOG] t= 1710s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.56 m/s
+2026-02-20 
+20:00:05,639 [INFO] 
+[FOG] t= 1740s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.86 m/s
+2026-02-20 
+20:00:05,797 [INFO] 
+[FOG] t= 1770s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.73 m/s
+2026-02-20 
+20:00:05,953 [INFO] 
+[FOG] t= 1800s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.11 m/s
+2026-02-20 
+20:00:06,127 [INFO] 
+[FOG] t= 1830s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.17 m/s
+2026-02-20 
+20:00:06,284 [INFO] 
+[FOG] t= 1860s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+20:00:06,431 [INFO] 
+[FOG] t= 1890s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+20:00:06,592 [INFO] 
+[FOG] t= 1920s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.13 m/s
+2026-02-20 
+20:00:06,754 [INFO] 
+[FOG] t= 1950s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.29 m/s
+2026-02-20 
+20:00:06,912 [INFO] 
+[FOG] t= 1980s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.45 m/s
+2026-02-20 
+20:00:07,078 [INFO] 
+[FOG] t= 2010s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.82 m/s
+2026-02-20 
+20:00:07,244 [INFO] 
+[FOG] t= 2040s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.76 m/s
+2026-02-20 
+20:00:07,396 [INFO] 
+[FOG] t= 2070s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.33 m/s
+2026-02-20 
+20:00:07,563 [INFO] 
+[FOG] t= 2100s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.18 m/s
+2026-02-20 
+20:00:07,716 [INFO] 
+[FOG] t= 2130s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.35 m/s
+2026-02-20 
+20:00:07,870 [INFO] 
+[FOG] t= 2160s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.89 m/s
+2026-02-20 
+20:00:08,045 [INFO] 
+[FOG] t= 2190s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.12 m/s
+2026-02-20 
+20:00:08,236 [INFO] 
+[FOG] t= 2220s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+20:00:08,421 [INFO] 
+[FOG] t= 2250s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+20:00:08,681 [INFO] 
+[FOG] t= 2280s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.31 m/s
+2026-02-20 
+20:00:08,910 [INFO] 
+[FOG] t= 2310s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.38 m/s
+2026-02-20 
+20:00:09,198 [INFO] 
+[FOG] t= 2340s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.49 m/s
+2026-02-20 
+20:00:09,454 [INFO] 
+[FOG] t= 2370s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+20:00:09,741 [INFO] 
+[FOG] t= 2400s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.57 m/s
+2026-02-20 
+20:00:09,999 [INFO] 
+[FOG] t= 2430s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.87 m/s
+2026-02-20 
+20:00:10,271 [INFO] 
+[FOG] t= 2460s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.54 m/s
+2026-02-20 
+20:00:10,561 [INFO] 
+[FOG] t= 2490s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.37 m/s
+2026-02-20 
+20:00:10,835 [INFO] 
+[FOG] t= 2520s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.62 m/s
+2026-02-20 
+20:00:11,097 [INFO] 
+[FOG] t= 2550s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.13 m/s
+2026-02-20 
+20:00:11,343 [INFO] 
+[FOG] t= 2580s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.40 m/s
+2026-02-20 
+20:00:11,574 [INFO] 
+[FOG] t= 2610s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.92 m/s
+2026-02-20 
+20:00:11,837 [INFO] 
+[FOG] t= 2640s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.96 m/s
+2026-02-20 
+20:00:12,064 [INFO] 
+[FOG] t= 2670s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.47 m/s
+2026-02-20 
+20:00:12,303 [INFO] 
+[FOG] t= 2700s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+20:00:12,513 [INFO] 
+[FOG] t= 2730s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+20:00:12,736 [INFO] 
+[FOG] t= 2760s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.32 m/s
+2026-02-20 
+20:00:12,965 [INFO] 
+[FOG] t= 2790s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.67 m/s
+2026-02-20 
+20:00:13,182 [INFO] 
+[FOG] t= 2820s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+20:00:13,387 [INFO] 
+[FOG] t= 2850s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.56 m/s
+2026-02-20 
+20:00:13,582 [INFO] 
+[FOG] t= 2880s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.07 m/s
+2026-02-20 
+20:00:13,796 [INFO] 
+[FOG] t= 2910s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.86 m/s
+2026-02-20 
+20:00:14,004 [INFO] 
+[FOG] t= 2940s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.34 m/s
+2026-02-20 
+20:00:14,223 [INFO] 
+[FOG] t= 2970s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.42 m/s
+2026-02-20 
+20:00:14,422 [INFO] 
+[FOG] t= 3000s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.88 m/s
+2026-02-20 
+20:00:14,611 [INFO] 
+[FOG] t= 3030s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.46 m/s
+2026-02-20 
+20:00:14,817 [INFO] 
+[FOG] t= 3060s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+20:00:15,014 [INFO] 
+[FOG] t= 3090s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.65 m/s
+2026-02-20 
+20:00:15,219 [INFO] 
+[FOG] t= 3120s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.20 m/s
+2026-02-20 
+20:00:15,419 [INFO] 
+[FOG] t= 3150s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.44 m/s
+2026-02-20 
+20:00:15,632 [INFO] 
+[FOG] t= 3180s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.06 m/s
+2026-02-20 
+20:00:15,854 [INFO] 
+[FOG] t= 3210s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.38 m/s
+2026-02-20 
+20:00:16,063 [INFO] 
+[FOG] t= 3240s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.93 m/s
+2026-02-20 
+20:00:16,261 [INFO] 
+[FOG] t= 3270s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.58 m/s
+2026-02-20 
+20:00:16,449 [INFO] 
+[FOG] t= 3300s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.80 m/s
+2026-02-20 
+20:00:16,658 [INFO] 
+[FOG] t= 3330s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.63 m/s
+2026-02-20 
+20:00:16,936 [INFO] 
+[FOG] t= 3360s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.30 m/s
+2026-02-20 
+20:00:17,163 [INFO] 
+[FOG] t= 3390s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.24 m/s
+2026-02-20 
+20:00:17,356 [INFO] 
+[FOG] t= 3420s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.83 m/s
+2026-02-20 
+20:00:17,550 [INFO] 
+[FOG] t= 3450s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.83 m/s
+2026-02-20 
+20:00:17,762 [INFO] 
+[FOG] t= 3480s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.03 m/s
+2026-02-20 
+20:00:17,959 [INFO] 
+[FOG] t= 3510s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.53 m/s
+2026-02-20 
+20:00:18,162 [INFO] 
+[FOG] t= 3540s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.01 m/s
+2026-02-20 
+20:00:18,343 [INFO] 
+[FOG] t= 3570s | 
+avg_waiting=  0.0 veh 
+| avg_speed=12.77 m/s
+2026-02-20 
+20:00:18,514 [INFO] 
+[FOG] t= 3600s | 
+avg_waiting=  0.0 veh 
+| avg_speed=11.84 m/s
+2026-02-20 
+20:00:19,074 [INFO] 
+Simulation (fog) 
+complete. Steps: 3600
+2026-02-20 
+20:00:19,077 [INFO] 
+Stats saved ΓåÆ C:\Use
+rs\nikitha\.gemini\ant
+igravity\scratch\fog-t
+raffic-simulator\logs\
+fog_stats.csv
+--- Logging error ---
+Traceback (most 
+recent call last):
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\logging\__init__.py
+", line 1154, in emit
+    stream.write(msg 
++ self.terminator)
+    ~~~~~~~~~~~~^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\encodings\cp1252.py
+", line 19, in encode
+    return codecs.char
+map_encode(input,self.
+errors,encoding_table)
+[0]
+           ~~~~~~~~~~~
+~~~~~~~~~~^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\u2192' in position 
+43: character maps to 
+<undefined>
+Call stack:
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 287, in 
+<module>
+    main()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 279, in 
+main
+    sim.run()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 231, in run
+    self._save_logs()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 251, in 
+_save_logs
+    log.info(f"Stats 
+saved ΓåÆ {csv_path}")
+Message: 'Stats saved 
+ΓåÆ C:\\Users\\nikitha
+\\.gemini\\antigravity
+\\scratch\\fog-traffic
+-simulator\\logs\\fog_
+stats.csv'
+Arguments: ()
+2026-02-20 
+20:00:19,372 [INFO] 
+Fog decisions saved 
+ΓåÆ C:\Users\nikitha\.
+gemini\antigravity\scr
+atch\fog-traffic-simul
+ator\logs\fog_decision
+s.json
+--- Logging error ---
+Traceback (most 
+recent call last):
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\logging\__init__.py
+", line 1154, in emit
+    stream.write(msg 
++ self.terminator)
+    ~~~~~~~~~~~~^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "C:\Users\nikit
+ha\AppData\Local\Progr
+ams\Python\Python313\L
+ib\encodings\cp1252.py
+", line 19, in encode
+    return codecs.char
+map_encode(input,self.
+errors,encoding_table)
+[0]
+           ~~~~~~~~~~~
+~~~~~~~~~~^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode character 
+'\u2192' in position 
+51: character maps to 
+<undefined>
+Call stack:
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 287, in 
+<module>
+    main()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 279, in 
+main
+    sim.run()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 231, in run
+    self._save_logs()
+  File "C:\Users\nikit
+ha\.gemini\antigravity
+\scratch\fog-traffic-s
+imulator\fog_simulator
+.py", line 261, in 
+_save_logs
+    log.info(f"Fog 
+decisions saved ΓåÆ 
+{json_path}")
+Message: 'Fog 
+decisions saved ΓåÆ C:
+\\Users\\nikitha\\.gem
+ini\\antigravity\\scra
+tch\\fog-traffic-simul
+ator\\logs\\fog_decisi
+ons.json'
+Arguments: ()
+
+[DONE] CLOUD simulation done. Logs in: C:\Users\nikitha\.gemini\antigravity\scratch\fog-traffic-simulator\logs
+
+
+[DONE] FOG simulation done. Logs in: C:\Users\nikitha\.gemini\antigravity\scratch\fog-traffic-simulator\logs
+
+[DONE] Both simulations complete. Run  python analysis/analyse.py  for comparison.

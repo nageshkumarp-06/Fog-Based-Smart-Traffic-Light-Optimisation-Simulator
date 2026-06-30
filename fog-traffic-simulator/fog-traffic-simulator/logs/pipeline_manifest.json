@@ -1,0 +1,65 @@
+{
+  "timestamp": "2026-03-28T09:42:03.234186",
+  "sim_params": {
+    "grid_size": 3,
+    "lanes_per_dir": 2,
+    "block_length": 220,
+    "speed_kmh": 50,
+    "vehicle_count": 3600,
+    "target_total_vehicles": 300,
+    "vehicle_count_per_hour": 3600,
+    "vehicle_count_mode": "user_input",
+    "duration": 300,
+    "seed": 42,
+    "density": "high",
+    "vehicle_types": [
+      "car",
+      "truck"
+    ],
+    "gui": true,
+    "gui_delay_ms": 120,
+    "keep_gui_open": true,
+    "show_scene_objects": false,
+    "cloud_provider": "none",
+    "cloud_auto_upload": false,
+    "cloud_bucket": "",
+    "cloud_container": "",
+    "cloud_connection_string": ""
+  },
+  "jobs": {
+    "cloud_upload": {
+      "job": "cloud_upload",
+      "status": "skipped",
+      "message": "[SKIP] Cloud upload disabled.",
+      "duration_s": 0.0
+    },
+    "ifogsim": {
+      "job": "ifogsim",
+      "status": "completed",
+      "duration_s": 1.94,
+      "summary_file": "C:\\Users\\NAGESH KUMAR P\\Documents\\6th sem\\cloud computing\\fog-traffic-simulator\\fog-traffic-simulator\\ifogsim_scenario\\results\\ifogsim_summary.txt",
+      "results_file": "C:\\Users\\NAGESH KUMAR P\\Documents\\6th sem\\cloud computing\\fog-traffic-simulator\\fog-traffic-simulator\\ifogsim_scenario\\results\\ifogsim_results.csv",
+      "stdout_tail": [
+        "  Energy saving       : -1189.9%",
+        "  CONCLUSION",
+        "  ----------",
+        "  Fog computing reduces traffic light decision latency by 92.3%",
+        "  compared to centralised cloud processing. This translates to",
+        "  faster adaptive signal timing and reduced vehicle queue lengths",
+        "  at intersections, as demonstrated by the SUMO simulation.",
+        "=============================================================",
+        "Simulation complete.",
+        "  Results -> ifogsim_scenario/results/ifogsim_results.csv",
+        "  Summary -> ifogsim_scenario/results/ifogsim_summary.txt",
+        "============================================================"
+      ],
+      "stderr_tail": [],
+      "summary": {
+        "fog_avg_latency": "31.510 ms  (min: 27.503, max: 35.497)",
+        "cloud_avg_latency": "409.128 ms  (min: 205.577, max: 605.413)",
+        "latency_reduction": "92.3%  (fog vs cloud)",
+        "energy_saving": "-1189.9%"
+      }
+    }
+  }
+}

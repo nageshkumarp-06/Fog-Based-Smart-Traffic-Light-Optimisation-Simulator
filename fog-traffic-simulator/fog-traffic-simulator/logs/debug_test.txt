@@ -1,0 +1,11 @@
+﻿TLS IDs: ('A0', 'A1', 'B0', 'B1')
+  A0: ('A1A0_0', 'B0A0_0')
+  A1: ('B1A1_0', 'A0A1_0')
+  B0: ('B1B0_0', 'A0B0_0')
+  B1: ('B0B1_0', 'A1B1_0')
+  step 0: vehicles=5, time=1
+  step 1: vehicles=6, time=2
+  step 2: vehicles=8, time=3
+  step 3: vehicles=8, time=4
+  step 4: vehicles=9, time=5
+Done

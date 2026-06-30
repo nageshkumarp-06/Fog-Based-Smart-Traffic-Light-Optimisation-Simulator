@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-05-06T05:23:53.038456",
+  "sim_time": 300.0,
+  "mode": "fog",
+  "vehicles": [
+    {
+      "id": "main_car_13.20",
+      "type": "car",
+      "speed": 15.32786247739289,
+      "edge": "B1B0",
+      "lane": "B1B0_1"
+    },
+    {
+      "id": "main_car_13.21",
+      "type": "car",
+      "speed": 12.241217475805216,
+      "edge": "C1B1",
+      "lane": "C1B1_1"
+    },
+    {
+      "id": "main_car_2.0",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    },
+    {
+      "id": "main_car_2.1",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    },
+    {
+      "id": "main_car_2.10",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    },
+    {
+      "id": "main_car_2.11",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    },
+    {
+      "id": "main_car_2.12",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    },
+    {
+      "id": "main_car_2.13",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_1"
+    },
+    {
+      "id": "main_car_2.14",
+      "type": "car",
+      "speed": 0.0,
+      "edge": "A1B1",
+      "lane": "A1B1_0"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+mode,sim_time,steps,total_waiting,avg_waiting,avg_speed_sum,avg_speed,wall_elapsed,throughput,n_vehicles
+cloud,30,30,351,11.7,325.2814661876349,10.84,1.71,3,61
+cloud,60,30,689,22.97,255.48950571916248,8.52,3.55,25,68
+cloud,84,24,743,30.96,208.11535428904062,8.67,5.17,19,96

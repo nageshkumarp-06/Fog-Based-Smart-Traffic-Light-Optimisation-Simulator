@@ -1,0 +1,9082 @@
+[
+  {
+    "sim_step": 1.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.094,
+    "emergency": false
+  },
+  {
+    "sim_step": 2.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.323,
+    "emergency": false
+  },
+  {
+    "sim_step": 3.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.451,
+    "emergency": false
+  },
+  {
+    "sim_step": 4.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.792,
+    "emergency": false
+  },
+  {
+    "sim_step": 5.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.366,
+    "emergency": false
+  },
+  {
+    "sim_step": 6.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.494,
+    "emergency": false
+  },
+  {
+    "sim_step": 7.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.719,
+    "emergency": false
+  },
+  {
+    "sim_step": 8.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.454,
+    "emergency": false
+  },
+  {
+    "sim_step": 9.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.344,
+    "emergency": false
+  },
+  {
+    "sim_step": 10.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.278,
+    "emergency": false
+  },
+  {
+    "sim_step": 11.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.553,
+    "emergency": false
+  },
+  {
+    "sim_step": 12.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.142,
+    "emergency": false
+  },
+  {
+    "sim_step": 13.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.759,
+    "emergency": false
+  },
+  {
+    "sim_step": 14.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.809,
+    "emergency": false
+  },
+  {
+    "sim_step": 15.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 18.246,
+    "emergency": false
+  },
+  {
+    "sim_step": 16.0,
+    "junction": "A1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.618,
+    "emergency": false
+  },
+  {
+    "sim_step": 17.0,
+    "junction": "A1",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 16.974,
+    "emergency": false
+  },
+  {
+    "sim_step": 18.0,
+    "junction": "A1",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 11.831,
+    "emergency": false
+  },
+  {
+    "sim_step": 19.0,
+    "junction": "A1",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 16.208,
+    "emergency": false
+  },
+  {
+    "sim_step": 20.0,
+    "junction": "A1",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 18.447,
+    "emergency": false
+  },
+  {
+    "sim_step": 21.0,
+    "junction": "A1",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 18.33,
+    "emergency": false
+  },
+  {
+    "sim_step": 22.0,
+    "junction": "A1",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 15.301,
+    "emergency": false
+  },
+  {
+    "sim_step": 23.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.937,
+    "emergency": false
+  },
+  {
+    "sim_step": 24.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.061,
+    "emergency": false
+  },
+  {
+    "sim_step": 25.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 17.078,
+    "emergency": false
+  },
+  {
+    "sim_step": 26.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 20.302,
+    "emergency": false
+  },
+  {
+    "sim_step": 27.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 16.96,
+    "emergency": false
+  },
+  {
+    "sim_step": 28.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 16.332,
+    "emergency": false
+  },
+  {
+    "sim_step": 29.0,
+    "junction": "A1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 22.098,
+    "emergency": false
+  },
+  {
+    "sim_step": 30.0,
+    "junction": "A1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 22.712,
+    "emergency": false
+  },
+  {
+    "sim_step": 31.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 17.665,
+    "emergency": false
+  },
+  {
+    "sim_step": 32.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 21.14,
+    "emergency": false
+  },
+  {
+    "sim_step": 33.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 14.627,
+    "emergency": false
+  },
+  {
+    "sim_step": 34.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 18.82,
+    "emergency": false
+  },
+  {
+    "sim_step": 35.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 21.5,
+    "emergency": false
+  },
+  {
+    "sim_step": 36.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 17.506,
+    "emergency": false
+  },
+  {
+    "sim_step": 37.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 13.8,
+    "emergency": false
+  },
+  {
+    "sim_step": 38.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 16.444,
+    "emergency": false
+  },
+  {
+    "sim_step": 39.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 20.731,
+    "emergency": false
+  },
+  {
+    "sim_step": 40.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 19.479,
+    "emergency": false
+  },
+  {
+    "sim_step": 41.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 18.344,
+    "emergency": false
+  },
+  {
+    "sim_step": 42.0,
+    "junction": "A1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 18.435,
+    "emergency": false
+  },
+  {
+    "sim_step": 43.0,
+    "junction": "A1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 16.46,
+    "emergency": false
+  },
+  {
+    "sim_step": 44.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 22.489,
+    "emergency": false
+  },
+  {
+    "sim_step": 45.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 23.217,
+    "emergency": false
+  },
+  {
+    "sim_step": 46.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 22.185,
+    "emergency": false
+  },
+  {
+    "sim_step": 47.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 19.605,
+    "emergency": false
+  },
+  {
+    "sim_step": 48.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 10.116,
+    "emergency": false
+  },
+  {
+    "sim_step": 49.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 21.864,
+    "emergency": false
+  },
+  {
+    "sim_step": 50.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 21.538,
+    "emergency": false
+  },
+  {
+    "sim_step": 51.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 18.194,
+    "emergency": false
+  },
+  {
+    "sim_step": 52.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 18.242,
+    "emergency": false
+  },
+  {
+    "sim_step": 53.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 21.277,
+    "emergency": false
+  },
+  {
+    "sim_step": 54.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 20.139,
+    "emergency": false
+  },
+  {
+    "sim_step": 55.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 20.757,
+    "emergency": false
+  },
+  {
+    "sim_step": 56.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 21.83,
+    "emergency": false
+  },
+  {
+    "sim_step": 57.0,
+    "junction": "A1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 18.53,
+    "emergency": false
+  },
+  {
+    "sim_step": 58.0,
+    "junction": "A1",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 14.671,
+    "emergency": false
+  },
+  {
+    "sim_step": 59.0,
+    "junction": "A1",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 9.94,
+    "emergency": false
+  },
+  {
+    "sim_step": 60.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 19.569,
+    "emergency": false
+  },
+  {
+    "sim_step": 61.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 23.578,
+    "emergency": false
+  },
+  {
+    "sim_step": 62.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 25.094,
+    "emergency": false
+  },
+  {
+    "sim_step": 63.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 20.972,
+    "emergency": false
+  },
+  {
+    "sim_step": 64.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 22.928,
+    "emergency": false
+  },
+  {
+    "sim_step": 65.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 23.125,
+    "emergency": false
+  },
+  {
+    "sim_step": 66.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 21.491,
+    "emergency": false
+  },
+  {
+    "sim_step": 67.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 21.814,
+    "emergency": false
+  },
+  {
+    "sim_step": 68.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 11.309,
+    "emergency": false
+  },
+  {
+    "sim_step": 69.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 21.12,
+    "emergency": false
+  },
+  {
+    "sim_step": 70.0,
+    "junction": "A1",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 26.41,
+    "emergency": false
+  },
+  {
+    "sim_step": 71.0,
+    "junction": "A1",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 16.891,
+    "emergency": false
+  },
+  {
+    "sim_step": 72.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 21.729,
+    "emergency": false
+  },
+  {
+    "sim_step": 73.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 22.983,
+    "emergency": false
+  },
+  {
+    "sim_step": 74.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 23.275,
+    "emergency": false
+  },
+  {
+    "sim_step": 75.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 15.276,
+    "emergency": false
+  },
+  {
+    "sim_step": 76.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 25.795,
+    "emergency": false
+  },
+  {
+    "sim_step": 77.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 22.152,
+    "emergency": false
+  },
+  {
+    "sim_step": 78.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 28.7,
+    "emergency": false
+  },
+  {
+    "sim_step": 79.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 23.263,
+    "emergency": false
+  },
+  {
+    "sim_step": 80.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 11.004,
+    "emergency": false
+  },
+  {
+    "sim_step": 81.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 26.989,
+    "emergency": false
+  },
+  {
+    "sim_step": 82.0,
+    "junction": "A1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 23.144,
+    "emergency": false
+  },
+  {
+    "sim_step": 83.0,
+    "junction": "A1",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 12.069,
+    "emergency": false
+  },
+  {
+    "sim_step": 84.0,
+    "junction": "A1",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 13.644,
+    "emergency": false
+  },
+  {
+    "sim_step": 85.0,
+    "junction": "A1",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 16.292,
+    "emergency": false
+  },
+  {
+    "sim_step": 86.0,
+    "junction": "A1",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 14.468,
+    "emergency": false
+  },
+  {
+    "sim_step": 87.0,
+    "junction": "A1",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 21.033,
+    "emergency": false
+  },
+  {
+    "sim_step": 88.0,
+    "junction": "A1",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 18.077,
+    "emergency": false
+  },
+  {
+    "sim_step": 89.0,
+    "junction": "A1",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 14.935,
+    "emergency": false
+  },
+  {
+    "sim_step": 90.0,
+    "junction": "A1",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 14.894,
+    "emergency": false
+  },
+  {
+    "sim_step": 91.0,
+    "junction": "A1",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 21.224,
+    "emergency": false
+  },
+  {
+    "sim_step": 92.0,
+    "junction": "A1",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 16.689,
+    "emergency": false
+  },
+  {
+    "sim_step": 93.0,
+    "junction": "A1",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 13.175,
+    "emergency": false
+  },
+  {
+    "sim_step": 94.0,
+    "junction": "A1",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 20.95,
+    "emergency": false
+  },
+  {
+    "sim_step": 95.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 23.461,
+    "emergency": false
+  },
+  {
+    "sim_step": 96.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 15.915,
+    "emergency": false
+  },
+  {
+    "sim_step": 97.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 12.754,
+    "emergency": false
+  },
+  {
+    "sim_step": 98.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 24.487,
+    "emergency": false
+  },
+  {
+    "sim_step": 99.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 26.744,
+    "emergency": false
+  },
+  {
+    "sim_step": 100.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 30.558,
+    "emergency": false
+  },
+  {
+    "sim_step": 101.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 30.658,
+    "emergency": false
+  },
+  {
+    "sim_step": 102.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 22.286,
+    "emergency": false
+  },
+  {
+    "sim_step": 103.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 30.397,
+    "emergency": false
+  },
+  {
+    "sim_step": 104.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 14.879,
+    "emergency": false
+  },
+  {
+    "sim_step": 105.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 20.957,
+    "emergency": false
+  },
+  {
+    "sim_step": 106.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 31.118,
+    "emergency": false
+  },
+  {
+    "sim_step": 107.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 16.329,
+    "emergency": false
+  },
+  {
+    "sim_step": 108.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 11.891,
+    "emergency": false
+  },
+  {
+    "sim_step": 109.0,
+    "junction": "A1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 26.843,
+    "emergency": false
+  },
+  {
+    "sim_step": 110.0,
+    "junction": "A1",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 31.833,
+    "emergency": false
+  },
+  {
+    "sim_step": 111.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 20.729,
+    "emergency": false
+  },
+  {
+    "sim_step": 112.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 25.332,
+    "emergency": false
+  },
+  {
+    "sim_step": 113.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 29.032,
+    "emergency": false
+  },
+  {
+    "sim_step": 114.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 16.669,
+    "emergency": false
+  },
+  {
+    "sim_step": 115.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 11.86,
+    "emergency": false
+  },
+  {
+    "sim_step": 116.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 17.711,
+    "emergency": false
+  },
+  {
+    "sim_step": 117.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 26.104,
+    "emergency": false
+  },
+  {
+    "sim_step": 118.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 17.72,
+    "emergency": false
+  },
+  {
+    "sim_step": 119.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 16.942,
+    "emergency": false
+  },
+  {
+    "sim_step": 120.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 29.196,
+    "emergency": false
+  },
+  {
+    "sim_step": 121.0,
+    "junction": "A1",
+    "queue": 40,
+    "duration": 60,
+    "latency_ms": 18.71,
+    "emergency": false
+  },
+  {
+    "sim_step": 122.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 15.733,
+    "emergency": false
+  },
+  {
+    "sim_step": 123.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 27.99,
+    "emergency": false
+  },
+  {
+    "sim_step": 124.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 18.051,
+    "emergency": false
+  },
+  {
+    "sim_step": 125.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 30.543,
+    "emergency": false
+  },
+  {
+    "sim_step": 126.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 27.397,
+    "emergency": false
+  },
+  {
+    "sim_step": 127.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 15.736,
+    "emergency": false
+  },
+  {
+    "sim_step": 128.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 33.273,
+    "emergency": false
+  },
+  {
+    "sim_step": 129.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 28.83,
+    "emergency": false
+  },
+  {
+    "sim_step": 130.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 19.393,
+    "emergency": false
+  },
+  {
+    "sim_step": 131.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 13.198,
+    "emergency": false
+  },
+  {
+    "sim_step": 132.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 32.731,
+    "emergency": false
+  },
+  {
+    "sim_step": 133.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 22.814,
+    "emergency": false
+  },
+  {
+    "sim_step": 134.0,
+    "junction": "A1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 19.416,
+    "emergency": false
+  },
+  {
+    "sim_step": 135.0,
+    "junction": "A1",
+    "queue": 46,
+    "duration": 60,
+    "latency_ms": 28.991,
+    "emergency": false
+  },
+  {
+    "sim_step": 136.0,
+    "junction": "A1",
+    "queue": 46,
+    "duration": 60,
+    "latency_ms": 30.887,
+    "emergency": false
+  },
+  {
+    "sim_step": 137.0,
+    "junction": "A1",
+    "queue": 46,
+    "duration": 60,
+    "latency_ms": 14.917,
+    "emergency": false
+  },
+  {
+    "sim_step": 138.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 32.254,
+    "emergency": false
+  },
+  {
+    "sim_step": 139.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 13.434,
+    "emergency": false
+  },
+  {
+    "sim_step": 140.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 30.657,
+    "emergency": false
+  },
+  {
+    "sim_step": 141.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 34.21,
+    "emergency": false
+  },
+  {
+    "sim_step": 142.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 14.076,
+    "emergency": false
+  },
+  {
+    "sim_step": 143.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 12.757,
+    "emergency": false
+  },
+  {
+    "sim_step": 144.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 30.645,
+    "emergency": false
+  },
+  {
+    "sim_step": 145.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 21.849,
+    "emergency": false
+  },
+  {
+    "sim_step": 146.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 17.759,
+    "emergency": false
+  },
+  {
+    "sim_step": 147.0,
+    "junction": "A1",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 28.358,
+    "emergency": false
+  },
+  {
+    "sim_step": 148.0,
+    "junction": "A1",
+    "queue": 50,
+    "duration": 60,
+    "latency_ms": 35.489,
+    "emergency": false
+  },
+  {
+    "sim_step": 149.0,
+    "junction": "A1",
+    "queue": 50,
+    "duration": 60,
+    "latency_ms": 33.846,
+    "emergency": false
+  },
+  {
+    "sim_step": 150.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 24.435,
+    "emergency": false
+  },
+  {
+    "sim_step": 151.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 22.176,
+    "emergency": false
+  },
+  {
+    "sim_step": 152.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 13.191,
+    "emergency": false
+  },
+  {
+    "sim_step": 153.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 32.829,
+    "emergency": false
+  },
+  {
+    "sim_step": 154.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 14.065,
+    "emergency": false
+  },
+  {
+    "sim_step": 155.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 26.075,
+    "emergency": false
+  },
+  {
+    "sim_step": 156.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 22.703,
+    "emergency": false
+  },
+  {
+    "sim_step": 157.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 31.613,
+    "emergency": false
+  },
+  {
+    "sim_step": 158.0,
+    "junction": "A1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 34.834,
+    "emergency": false
+  },
+  {
+    "sim_step": 159.0,
+    "junction": "A1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 36.821,
+    "emergency": false
+  },
+  {
+    "sim_step": 160.0,
+    "junction": "A1",
+    "queue": 56,
+    "duration": 60,
+    "latency_ms": 29.9,
+    "emergency": false
+  },
+  {
+    "sim_step": 161.0,
+    "junction": "A1",
+    "queue": 58,
+    "duration": 60,
+    "latency_ms": 25.013,
+    "emergency": false
+  },
+  {
+    "sim_step": 162.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 38.175,
+    "emergency": false
+  },
+  {
+    "sim_step": 163.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 36.166,
+    "emergency": false
+  },
+  {
+    "sim_step": 164.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 36.171,
+    "emergency": false
+  },
+  {
+    "sim_step": 165.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 32.626,
+    "emergency": false
+  },
+  {
+    "sim_step": 166.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 36.166,
+    "emergency": false
+  },
+  {
+    "sim_step": 167.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 24.313,
+    "emergency": false
+  },
+  {
+    "sim_step": 168.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 16.633,
+    "emergency": false
+  },
+  {
+    "sim_step": 169.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 33.345,
+    "emergency": false
+  },
+  {
+    "sim_step": 170.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 19.0,
+    "emergency": false
+  },
+  {
+    "sim_step": 171.0,
+    "junction": "A1",
+    "queue": 60,
+    "duration": 60,
+    "latency_ms": 21.031,
+    "emergency": false
+  },
+  {
+    "sim_step": 172.0,
+    "junction": "A1",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 37.697,
+    "emergency": false
+  },
+  {
+    "sim_step": 173.0,
+    "junction": "A1",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 23.694,
+    "emergency": false
+  },
+  {
+    "sim_step": 174.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 29.848,
+    "emergency": false
+  },
+  {
+    "sim_step": 175.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 17.06,
+    "emergency": false
+  },
+  {
+    "sim_step": 176.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 14.282,
+    "emergency": false
+  },
+  {
+    "sim_step": 177.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 30.329,
+    "emergency": false
+  },
+  {
+    "sim_step": 178.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 34.194,
+    "emergency": false
+  },
+  {
+    "sim_step": 179.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 18.628,
+    "emergency": false
+  },
+  {
+    "sim_step": 180.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 40.086,
+    "emergency": false
+  },
+  {
+    "sim_step": 181.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 35.613,
+    "emergency": false
+  },
+  {
+    "sim_step": 182.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 16.061,
+    "emergency": false
+  },
+  {
+    "sim_step": 183.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 14.71,
+    "emergency": false
+  },
+  {
+    "sim_step": 184.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 29.173,
+    "emergency": false
+  },
+  {
+    "sim_step": 185.0,
+    "junction": "A1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 17.936,
+    "emergency": false
+  },
+  {
+    "sim_step": 186.0,
+    "junction": "A1",
+    "queue": 66,
+    "duration": 60,
+    "latency_ms": 25.201,
+    "emergency": false
+  },
+  {
+    "sim_step": 187.0,
+    "junction": "A1",
+    "queue": 66,
+    "duration": 60,
+    "latency_ms": 38.814,
+    "emergency": false
+  },
+  {
+    "sim_step": 188.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 23.676,
+    "emergency": false
+  },
+  {
+    "sim_step": 189.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 32.904,
+    "emergency": false
+  },
+  {
+    "sim_step": 190.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 21.721,
+    "emergency": false
+  },
+  {
+    "sim_step": 191.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 29.568,
+    "emergency": false
+  },
+  {
+    "sim_step": 192.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 20.202,
+    "emergency": false
+  },
+  {
+    "sim_step": 193.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 30.025,
+    "emergency": false
+  },
+  {
+    "sim_step": 194.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 38.503,
+    "emergency": false
+  },
+  {
+    "sim_step": 195.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 41.352,
+    "emergency": false
+  },
+  {
+    "sim_step": 196.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 36.533,
+    "emergency": false
+  },
+  {
+    "sim_step": 197.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 15.59,
+    "emergency": false
+  },
+  {
+    "sim_step": 198.0,
+    "junction": "A1",
+    "queue": 68,
+    "duration": 60,
+    "latency_ms": 38.989,
+    "emergency": false
+  },
+  {
+    "sim_step": 199.0,
+    "junction": "A1",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 17.979,
+    "emergency": false
+  },
+  {
+    "sim_step": 200.0,
+    "junction": "A1",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 39.957,
+    "emergency": false
+  },
+  {
+    "sim_step": 201.0,
+    "junction": "A1",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 31.563,
+    "emergency": false
+  },
+  {
+    "sim_step": 202.0,
+    "junction": "A1",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 22.919,
+    "emergency": false
+  },
+  {
+    "sim_step": 203.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 22.237,
+    "emergency": false
+  },
+  {
+    "sim_step": 204.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 26.197,
+    "emergency": false
+  },
+  {
+    "sim_step": 205.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 19.438,
+    "emergency": false
+  },
+  {
+    "sim_step": 206.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 15.862,
+    "emergency": false
+  },
+  {
+    "sim_step": 207.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 42.582,
+    "emergency": false
+  },
+  {
+    "sim_step": 208.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 36.641,
+    "emergency": false
+  },
+  {
+    "sim_step": 209.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 37.887,
+    "emergency": false
+  },
+  {
+    "sim_step": 210.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 36.81,
+    "emergency": false
+  },
+  {
+    "sim_step": 211.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 29.622,
+    "emergency": false
+  },
+  {
+    "sim_step": 212.0,
+    "junction": "A1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 17.734,
+    "emergency": false
+  },
+  {
+    "sim_step": 213.0,
+    "junction": "A1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 15.598,
+    "emergency": false
+  },
+  {
+    "sim_step": 214.0,
+    "junction": "A1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 39.638,
+    "emergency": false
+  },
+  {
+    "sim_step": 215.0,
+    "junction": "A1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 30.333,
+    "emergency": false
+  },
+  {
+    "sim_step": 216.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 16.297,
+    "emergency": false
+  },
+  {
+    "sim_step": 217.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 41.685,
+    "emergency": false
+  },
+  {
+    "sim_step": 218.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 27.016,
+    "emergency": false
+  },
+  {
+    "sim_step": 219.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 39.811,
+    "emergency": false
+  },
+  {
+    "sim_step": 220.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 41.683,
+    "emergency": false
+  },
+  {
+    "sim_step": 221.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 27.881,
+    "emergency": false
+  },
+  {
+    "sim_step": 222.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 38.639,
+    "emergency": false
+  },
+  {
+    "sim_step": 223.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 24.303,
+    "emergency": false
+  },
+  {
+    "sim_step": 224.0,
+    "junction": "A1",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 36.384,
+    "emergency": false
+  },
+  {
+    "sim_step": 225.0,
+    "junction": "A1",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 19.606,
+    "emergency": false
+  },
+  {
+    "sim_step": 226.0,
+    "junction": "A1",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 46.32,
+    "emergency": false
+  },
+  {
+    "sim_step": 227.0,
+    "junction": "A1",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 45.679,
+    "emergency": false
+  },
+  {
+    "sim_step": 1.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.103,
+    "emergency": false
+  },
+  {
+    "sim_step": 2.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.36,
+    "emergency": false
+  },
+  {
+    "sim_step": 3.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.364,
+    "emergency": false
+  },
+  {
+    "sim_step": 4.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.499,
+    "emergency": false
+  },
+  {
+    "sim_step": 5.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.968,
+    "emergency": false
+  },
+  {
+    "sim_step": 6.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 19.422,
+    "emergency": false
+  },
+  {
+    "sim_step": 7.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.586,
+    "emergency": false
+  },
+  {
+    "sim_step": 8.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 18.221,
+    "emergency": false
+  },
+  {
+    "sim_step": 9.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.622,
+    "emergency": false
+  },
+  {
+    "sim_step": 10.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.5,
+    "emergency": false
+  },
+  {
+    "sim_step": 11.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.4,
+    "emergency": false
+  },
+  {
+    "sim_step": 12.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 19.204,
+    "emergency": false
+  },
+  {
+    "sim_step": 13.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 19.256,
+    "emergency": false
+  },
+  {
+    "sim_step": 14.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.439,
+    "emergency": false
+  },
+  {
+    "sim_step": 15.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.044,
+    "emergency": false
+  },
+  {
+    "sim_step": 16.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 22.151,
+    "emergency": false
+  },
+  {
+    "sim_step": 17.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 25.053,
+    "emergency": false
+  },
+  {
+    "sim_step": 18.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.608,
+    "emergency": false
+  },
+  {
+    "sim_step": 19.0,
+    "junction": "B0",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 23.145,
+    "emergency": false
+  },
+  {
+    "sim_step": 20.0,
+    "junction": "B0",
+    "queue": 1,
+    "duration": 25,
+    "latency_ms": 23.311,
+    "emergency": false
+  },
+  {
+    "sim_step": 21.0,
+    "junction": "B0",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 22.279,
+    "emergency": false
+  },
+  {
+    "sim_step": 22.0,
+    "junction": "B0",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 16.353,
+    "emergency": false
+  },
+  {
+    "sim_step": 23.0,
+    "junction": "B0",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 23.894,
+    "emergency": false
+  },
+  {
+    "sim_step": 24.0,
+    "junction": "B0",
+    "queue": 5,
+    "duration": 35,
+    "latency_ms": 22.592,
+    "emergency": false
+  },
+  {
+    "sim_step": 25.0,
+    "junction": "B0",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 23.105,
+    "emergency": false
+  },
+  {
+    "sim_step": 26.0,
+    "junction": "B0",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.655,
+    "emergency": false
+  },
+  {
+    "sim_step": 27.0,
+    "junction": "B0",
+    "queue": 11,
+    "duration": 45,
+    "latency_ms": 24.238,
+    "emergency": false
+  },
+  {
+    "sim_step": 28.0,
+    "junction": "B0",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 19.959,
+    "emergency": false
+  },
+  {
+    "sim_step": 29.0,
+    "junction": "B0",
+    "queue": 17,
+    "duration": 45,
+    "latency_ms": 25.783,
+    "emergency": false
+  },
+  {
+    "sim_step": 30.0,
+    "junction": "B0",
+    "queue": 17,
+    "duration": 45,
+    "latency_ms": 25.776,
+    "emergency": false
+  },
+  {
+    "sim_step": 31.0,
+    "junction": "B0",
+    "queue": 17,
+    "duration": 45,
+    "latency_ms": 22.691,
+    "emergency": false
+  },
+  {
+    "sim_step": 32.0,
+    "junction": "B0",
+    "queue": 17,
+    "duration": 45,
+    "latency_ms": 23.078,
+    "emergency": false
+  },
+  {
+    "sim_step": 33.0,
+    "junction": "B0",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 11.85,
+    "emergency": false
+  },
+  {
+    "sim_step": 34.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 23.606,
+    "emergency": false
+  },
+  {
+    "sim_step": 35.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 28.584,
+    "emergency": false
+  },
+  {
+    "sim_step": 36.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 21.566,
+    "emergency": false
+  },
+  {
+    "sim_step": 37.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 21.835,
+    "emergency": false
+  },
+  {
+    "sim_step": 38.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 18.902,
+    "emergency": false
+  },
+  {
+    "sim_step": 39.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 27.142,
+    "emergency": false
+  },
+  {
+    "sim_step": 40.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 18.843,
+    "emergency": false
+  },
+  {
+    "sim_step": 41.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 27.359,
+    "emergency": false
+  },
+  {
+    "sim_step": 42.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 21.415,
+    "emergency": false
+  },
+  {
+    "sim_step": 43.0,
+    "junction": "B0",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 24.303,
+    "emergency": false
+  },
+  {
+    "sim_step": 44.0,
+    "junction": "B0",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 30.914,
+    "emergency": false
+  },
+  {
+    "sim_step": 45.0,
+    "junction": "B0",
+    "queue": 25,
+    "duration": 60,
+    "latency_ms": 22.269,
+    "emergency": false
+  },
+  {
+    "sim_step": 46.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 26.347,
+    "emergency": false
+  },
+  {
+    "sim_step": 47.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 25.791,
+    "emergency": false
+  },
+  {
+    "sim_step": 48.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 12.671,
+    "emergency": false
+  },
+  {
+    "sim_step": 49.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 28.349,
+    "emergency": false
+  },
+  {
+    "sim_step": 50.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 24.531,
+    "emergency": false
+  },
+  {
+    "sim_step": 51.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 23.037,
+    "emergency": false
+  },
+  {
+    "sim_step": 52.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 21.642,
+    "emergency": false
+  },
+  {
+    "sim_step": 53.0,
+    "junction": "B0",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 31.43,
+    "emergency": false
+  },
+  {
+    "sim_step": 54.0,
+    "junction": "B0",
+    "queue": 31,
+    "duration": 60,
+    "latency_ms": 24.863,
+    "emergency": false
+  },
+  {
+    "sim_step": 55.0,
+    "junction": "B0",
+    "queue": 31,
+    "duration": 60,
+    "latency_ms": 27.287,
+    "emergency": false
+  },
+  {
+    "sim_step": 56.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 22.918,
+    "emergency": false
+  },
+  {
+    "sim_step": 57.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 22.272,
+    "emergency": false
+  },
+  {
+    "sim_step": 58.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 26.045,
+    "emergency": false
+  },
+  {
+    "sim_step": 59.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 12.429,
+    "emergency": false
+  },
+  {
+    "sim_step": 60.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 30.099,
+    "emergency": false
+  },
+  {
+    "sim_step": 61.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 26.167,
+    "emergency": false
+  },
+  {
+    "sim_step": 62.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 34.089,
+    "emergency": false
+  },
+  {
+    "sim_step": 63.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 29.545,
+    "emergency": false
+  },
+  {
+    "sim_step": 64.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 26.483,
+    "emergency": false
+  },
+  {
+    "sim_step": 65.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 28.4,
+    "emergency": false
+  },
+  {
+    "sim_step": 66.0,
+    "junction": "B0",
+    "queue": 35,
+    "duration": 60,
+    "latency_ms": 31.558,
+    "emergency": false
+  },
+  {
+    "sim_step": 67.0,
+    "junction": "B0",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 25.074,
+    "emergency": false
+  },
+  {
+    "sim_step": 68.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 12.65,
+    "emergency": false
+  },
+  {
+    "sim_step": 69.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 28.911,
+    "emergency": false
+  },
+  {
+    "sim_step": 70.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 34.957,
+    "emergency": false
+  },
+  {
+    "sim_step": 71.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 23.405,
+    "emergency": false
+  },
+  {
+    "sim_step": 72.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 27.504,
+    "emergency": false
+  },
+  {
+    "sim_step": 73.0,
+    "junction": "B0",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 28.157,
+    "emergency": false
+  },
+  {
+    "sim_step": 74.0,
+    "junction": "B0",
+    "queue": 42,
+    "duration": 60,
+    "latency_ms": 32.386,
+    "emergency": false
+  },
+  {
+    "sim_step": 75.0,
+    "junction": "B0",
+    "queue": 42,
+    "duration": 60,
+    "latency_ms": 15.352,
+    "emergency": false
+  },
+  {
+    "sim_step": 76.0,
+    "junction": "B0",
+    "queue": 42,
+    "duration": 60,
+    "latency_ms": 32.177,
+    "emergency": false
+  },
+  {
+    "sim_step": 77.0,
+    "junction": "B0",
+    "queue": 42,
+    "duration": 60,
+    "latency_ms": 31.091,
+    "emergency": false
+  },
+  {
+    "sim_step": 78.0,
+    "junction": "B0",
+    "queue": 42,
+    "duration": 60,
+    "latency_ms": 34.426,
+    "emergency": false
+  },
+  {
+    "sim_step": 79.0,
+    "junction": "B0",
+    "queue": 45,
+    "duration": 60,
+    "latency_ms": 27.218,
+    "emergency": false
+  },
+  {
+    "sim_step": 80.0,
+    "junction": "B0",
+    "queue": 45,
+    "duration": 60,
+    "latency_ms": 14.581,
+    "emergency": false
+  },
+  {
+    "sim_step": 81.0,
+    "junction": "B0",
+    "queue": 45,
+    "duration": 60,
+    "latency_ms": 36.021,
+    "emergency": false
+  },
+  {
+    "sim_step": 82.0,
+    "junction": "B0",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 36.368,
+    "emergency": false
+  },
+  {
+    "sim_step": 83.0,
+    "junction": "B0",
+    "queue": 48,
+    "duration": 60,
+    "latency_ms": 15.664,
+    "emergency": false
+  },
+  {
+    "sim_step": 84.0,
+    "junction": "B0",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 17.407,
+    "emergency": false
+  },
+  {
+    "sim_step": 85.0,
+    "junction": "B0",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 18.297,
+    "emergency": false
+  },
+  {
+    "sim_step": 86.0,
+    "junction": "B0",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 15.636,
+    "emergency": false
+  },
+  {
+    "sim_step": 87.0,
+    "junction": "B0",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 29.77,
+    "emergency": false
+  },
+  {
+    "sim_step": 88.0,
+    "junction": "B0",
+    "queue": 55,
+    "duration": 60,
+    "latency_ms": 22.611,
+    "emergency": false
+  },
+  {
+    "sim_step": 89.0,
+    "junction": "B0",
+    "queue": 55,
+    "duration": 60,
+    "latency_ms": 18.881,
+    "emergency": false
+  },
+  {
+    "sim_step": 90.0,
+    "junction": "B0",
+    "queue": 56,
+    "duration": 60,
+    "latency_ms": 21.672,
+    "emergency": false
+  },
+  {
+    "sim_step": 91.0,
+    "junction": "B0",
+    "queue": 56,
+    "duration": 60,
+    "latency_ms": 25.007,
+    "emergency": false
+  },
+  {
+    "sim_step": 92.0,
+    "junction": "B0",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 22.735,
+    "emergency": false
+  },
+  {
+    "sim_step": 93.0,
+    "junction": "B0",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 16.857,
+    "emergency": false
+  },
+  {
+    "sim_step": 94.0,
+    "junction": "B0",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 27.966,
+    "emergency": false
+  },
+  {
+    "sim_step": 95.0,
+    "junction": "B0",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 27.516,
+    "emergency": false
+  },
+  {
+    "sim_step": 96.0,
+    "junction": "B0",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 23.022,
+    "emergency": false
+  },
+  {
+    "sim_step": 97.0,
+    "junction": "B0",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 26.81,
+    "emergency": false
+  },
+  {
+    "sim_step": 98.0,
+    "junction": "B0",
+    "queue": 63,
+    "duration": 60,
+    "latency_ms": 36.061,
+    "emergency": false
+  },
+  {
+    "sim_step": 99.0,
+    "junction": "B0",
+    "queue": 63,
+    "duration": 60,
+    "latency_ms": 39.04,
+    "emergency": false
+  },
+  {
+    "sim_step": 100.0,
+    "junction": "B0",
+    "queue": 63,
+    "duration": 60,
+    "latency_ms": 30.69,
+    "emergency": false
+  },
+  {
+    "sim_step": 101.0,
+    "junction": "B0",
+    "queue": 63,
+    "duration": 60,
+    "latency_ms": 41.031,
+    "emergency": false
+  },
+  {
+    "sim_step": 102.0,
+    "junction": "B0",
+    "queue": 63,
+    "duration": 60,
+    "latency_ms": 40.376,
+    "emergency": false
+  },
+  {
+    "sim_step": 103.0,
+    "junction": "B0",
+    "queue": 66,
+    "duration": 60,
+    "latency_ms": 29.646,
+    "emergency": false
+  },
+  {
+    "sim_step": 104.0,
+    "junction": "B0",
+    "queue": 66,
+    "duration": 60,
+    "latency_ms": 29.509,
+    "emergency": false
+  },
+  {
+    "sim_step": 105.0,
+    "junction": "B0",
+    "queue": 69,
+    "duration": 60,
+    "latency_ms": 28.974,
+    "emergency": false
+  },
+  {
+    "sim_step": 106.0,
+    "junction": "B0",
+    "queue": 69,
+    "duration": 60,
+    "latency_ms": 42.416,
+    "emergency": false
+  },
+  {
+    "sim_step": 107.0,
+    "junction": "B0",
+    "queue": 69,
+    "duration": 60,
+    "latency_ms": 17.752,
+    "emergency": false
+  },
+  {
+    "sim_step": 108.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 19.023,
+    "emergency": false
+  },
+  {
+    "sim_step": 109.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 40.951,
+    "emergency": false
+  },
+  {
+    "sim_step": 110.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 32.253,
+    "emergency": false
+  },
+  {
+    "sim_step": 111.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 25.967,
+    "emergency": false
+  },
+  {
+    "sim_step": 112.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 38.076,
+    "emergency": false
+  },
+  {
+    "sim_step": 113.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 40.231,
+    "emergency": false
+  },
+  {
+    "sim_step": 114.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 17.268,
+    "emergency": false
+  },
+  {
+    "sim_step": 115.0,
+    "junction": "B0",
+    "queue": 70,
+    "duration": 60,
+    "latency_ms": 16.328,
+    "emergency": false
+  },
+  {
+    "sim_step": 116.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 43.226,
+    "emergency": false
+  },
+  {
+    "sim_step": 117.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 42.117,
+    "emergency": false
+  },
+  {
+    "sim_step": 118.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 26.894,
+    "emergency": false
+  },
+  {
+    "sim_step": 119.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 27.853,
+    "emergency": false
+  },
+  {
+    "sim_step": 120.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 40.684,
+    "emergency": false
+  },
+  {
+    "sim_step": 121.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 16.826,
+    "emergency": false
+  },
+  {
+    "sim_step": 122.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 21.368,
+    "emergency": false
+  },
+  {
+    "sim_step": 123.0,
+    "junction": "B0",
+    "queue": 73,
+    "duration": 60,
+    "latency_ms": 41.897,
+    "emergency": false
+  },
+  {
+    "sim_step": 124.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 19.355,
+    "emergency": false
+  },
+  {
+    "sim_step": 125.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 47.345,
+    "emergency": false
+  },
+  {
+    "sim_step": 126.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 26.103,
+    "emergency": false
+  },
+  {
+    "sim_step": 127.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 17.333,
+    "emergency": false
+  },
+  {
+    "sim_step": 128.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 32.642,
+    "emergency": false
+  },
+  {
+    "sim_step": 129.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 42.939,
+    "emergency": false
+  },
+  {
+    "sim_step": 130.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 27.287,
+    "emergency": false
+  },
+  {
+    "sim_step": 131.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 18.625,
+    "emergency": false
+  },
+  {
+    "sim_step": 132.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 42.506,
+    "emergency": false
+  },
+  {
+    "sim_step": 133.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 27.114,
+    "emergency": false
+  },
+  {
+    "sim_step": 134.0,
+    "junction": "B0",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 24.767,
+    "emergency": false
+  },
+  {
+    "sim_step": 135.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 41.895,
+    "emergency": false
+  },
+  {
+    "sim_step": 136.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 29.195,
+    "emergency": false
+  },
+  {
+    "sim_step": 137.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 16.669,
+    "emergency": false
+  },
+  {
+    "sim_step": 138.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 37.509,
+    "emergency": false
+  },
+  {
+    "sim_step": 139.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 16.457,
+    "emergency": false
+  },
+  {
+    "sim_step": 140.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 42.518,
+    "emergency": false
+  },
+  {
+    "sim_step": 141.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 36.455,
+    "emergency": false
+  },
+  {
+    "sim_step": 142.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 16.426,
+    "emergency": false
+  },
+  {
+    "sim_step": 143.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 16.831,
+    "emergency": false
+  },
+  {
+    "sim_step": 144.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 37.066,
+    "emergency": false
+  },
+  {
+    "sim_step": 145.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 30.545,
+    "emergency": false
+  },
+  {
+    "sim_step": 146.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 15.44,
+    "emergency": false
+  },
+  {
+    "sim_step": 147.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 38.525,
+    "emergency": false
+  },
+  {
+    "sim_step": 148.0,
+    "junction": "B0",
+    "queue": 75,
+    "duration": 60,
+    "latency_ms": 35.874,
+    "emergency": false
+  },
+  {
+    "sim_step": 149.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 44.925,
+    "emergency": false
+  },
+  {
+    "sim_step": 150.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 36.249,
+    "emergency": false
+  },
+  {
+    "sim_step": 151.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 17.551,
+    "emergency": false
+  },
+  {
+    "sim_step": 152.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 16.827,
+    "emergency": false
+  },
+  {
+    "sim_step": 153.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 38.688,
+    "emergency": false
+  },
+  {
+    "sim_step": 154.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 16.585,
+    "emergency": false
+  },
+  {
+    "sim_step": 155.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 25.444,
+    "emergency": false
+  },
+  {
+    "sim_step": 156.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 28.846,
+    "emergency": false
+  },
+  {
+    "sim_step": 157.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 39.623,
+    "emergency": false
+  },
+  {
+    "sim_step": 158.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 42.371,
+    "emergency": false
+  },
+  {
+    "sim_step": 159.0,
+    "junction": "B0",
+    "queue": 76,
+    "duration": 60,
+    "latency_ms": 43.871,
+    "emergency": false
+  },
+  {
+    "sim_step": 160.0,
+    "junction": "B0",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 36.626,
+    "emergency": false
+  },
+  {
+    "sim_step": 161.0,
+    "junction": "B0",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 43.927,
+    "emergency": false
+  },
+  {
+    "sim_step": 162.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 36.668,
+    "emergency": false
+  },
+  {
+    "sim_step": 163.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 43.798,
+    "emergency": false
+  },
+  {
+    "sim_step": 164.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 40.772,
+    "emergency": false
+  },
+  {
+    "sim_step": 165.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 35.67,
+    "emergency": false
+  },
+  {
+    "sim_step": 166.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 40.758,
+    "emergency": false
+  },
+  {
+    "sim_step": 167.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 28.103,
+    "emergency": false
+  },
+  {
+    "sim_step": 168.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 17.924,
+    "emergency": false
+  },
+  {
+    "sim_step": 169.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 45.046,
+    "emergency": false
+  },
+  {
+    "sim_step": 170.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 17.148,
+    "emergency": false
+  },
+  {
+    "sim_step": 171.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 22.905,
+    "emergency": false
+  },
+  {
+    "sim_step": 172.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 36.806,
+    "emergency": false
+  },
+  {
+    "sim_step": 173.0,
+    "junction": "B0",
+    "queue": 78,
+    "duration": 60,
+    "latency_ms": 26.248,
+    "emergency": false
+  },
+  {
+    "sim_step": 174.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 45.765,
+    "emergency": false
+  },
+  {
+    "sim_step": 175.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 16.997,
+    "emergency": false
+  },
+  {
+    "sim_step": 176.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 16.722,
+    "emergency": false
+  },
+  {
+    "sim_step": 177.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 41.16,
+    "emergency": false
+  },
+  {
+    "sim_step": 178.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 32.304,
+    "emergency": false
+  },
+  {
+    "sim_step": 179.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 26.162,
+    "emergency": false
+  },
+  {
+    "sim_step": 180.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 48.104,
+    "emergency": false
+  },
+  {
+    "sim_step": 181.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 30.333,
+    "emergency": false
+  },
+  {
+    "sim_step": 182.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 16.966,
+    "emergency": false
+  },
+  {
+    "sim_step": 183.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 21.099,
+    "emergency": false
+  },
+  {
+    "sim_step": 184.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 17.782,
+    "emergency": false
+  },
+  {
+    "sim_step": 185.0,
+    "junction": "B0",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 21.759,
+    "emergency": false
+  },
+  {
+    "sim_step": 186.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 45.833,
+    "emergency": false
+  },
+  {
+    "sim_step": 187.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 45.826,
+    "emergency": false
+  },
+  {
+    "sim_step": 188.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 28.221,
+    "emergency": false
+  },
+  {
+    "sim_step": 189.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 41.654,
+    "emergency": false
+  },
+  {
+    "sim_step": 190.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 41.887,
+    "emergency": false
+  },
+  {
+    "sim_step": 191.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 40.085,
+    "emergency": false
+  },
+  {
+    "sim_step": 192.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 18.018,
+    "emergency": false
+  },
+  {
+    "sim_step": 193.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 23.342,
+    "emergency": false
+  },
+  {
+    "sim_step": 194.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 36.882,
+    "emergency": false
+  },
+  {
+    "sim_step": 195.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 46.606,
+    "emergency": false
+  },
+  {
+    "sim_step": 196.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 25.019,
+    "emergency": false
+  },
+  {
+    "sim_step": 197.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 16.496,
+    "emergency": false
+  },
+  {
+    "sim_step": 198.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 41.919,
+    "emergency": false
+  },
+  {
+    "sim_step": 199.0,
+    "junction": "B0",
+    "queue": 80,
+    "duration": 60,
+    "latency_ms": 18.039,
+    "emergency": false
+  },
+  {
+    "sim_step": 200.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 42.452,
+    "emergency": false
+  },
+  {
+    "sim_step": 201.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 30.497,
+    "emergency": false
+  },
+  {
+    "sim_step": 202.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 45.855,
+    "emergency": false
+  },
+  {
+    "sim_step": 203.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 16.308,
+    "emergency": false
+  },
+  {
+    "sim_step": 204.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 27.736,
+    "emergency": false
+  },
+  {
+    "sim_step": 205.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 28.863,
+    "emergency": false
+  },
+  {
+    "sim_step": 206.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 21.12,
+    "emergency": false
+  },
+  {
+    "sim_step": 207.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 40.625,
+    "emergency": false
+  },
+  {
+    "sim_step": 208.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 31.751,
+    "emergency": false
+  },
+  {
+    "sim_step": 209.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 39.493,
+    "emergency": false
+  },
+  {
+    "sim_step": 210.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 46.327,
+    "emergency": false
+  },
+  {
+    "sim_step": 211.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 41.882,
+    "emergency": false
+  },
+  {
+    "sim_step": 212.0,
+    "junction": "B0",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 17.801,
+    "emergency": false
+  },
+  {
+    "sim_step": 213.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 17.274,
+    "emergency": false
+  },
+  {
+    "sim_step": 214.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 48.79,
+    "emergency": false
+  },
+  {
+    "sim_step": 215.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 30.092,
+    "emergency": false
+  },
+  {
+    "sim_step": 216.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 17.908,
+    "emergency": false
+  },
+  {
+    "sim_step": 217.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 43.445,
+    "emergency": false
+  },
+  {
+    "sim_step": 218.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 27.887,
+    "emergency": false
+  },
+  {
+    "sim_step": 219.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 45.358,
+    "emergency": false
+  },
+  {
+    "sim_step": 220.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 50.443,
+    "emergency": false
+  },
+  {
+    "sim_step": 221.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 31.21,
+    "emergency": false
+  },
+  {
+    "sim_step": 222.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 30.992,
+    "emergency": false
+  },
+  {
+    "sim_step": 223.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 24.723,
+    "emergency": false
+  },
+  {
+    "sim_step": 224.0,
+    "junction": "B0",
+    "queue": 82,
+    "duration": 60,
+    "latency_ms": 30.268,
+    "emergency": false
+  },
+  {
+    "sim_step": 225.0,
+    "junction": "B0",
+    "queue": 83,
+    "duration": 60,
+    "latency_ms": 44.516,
+    "emergency": false
+  },
+  {
+    "sim_step": 226.0,
+    "junction": "B0",
+    "queue": 83,
+    "duration": 60,
+    "latency_ms": 49.087,
+    "emergency": false
+  },
+  {
+    "sim_step": 227.0,
+    "junction": "B0",
+    "queue": 83,
+    "duration": 60,
+    "latency_ms": 39.689,
+    "emergency": false
+  },
+  {
+    "sim_step": 1.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.323,
+    "emergency": false
+  },
+  {
+    "sim_step": 2.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.328,
+    "emergency": false
+  },
+  {
+    "sim_step": 3.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 27.955,
+    "emergency": false
+  },
+  {
+    "sim_step": 4.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 25.001,
+    "emergency": false
+  },
+  {
+    "sim_step": 5.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.694,
+    "emergency": false
+  },
+  {
+    "sim_step": 6.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 29.785,
+    "emergency": false
+  },
+  {
+    "sim_step": 7.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 20.024,
+    "emergency": false
+  },
+  {
+    "sim_step": 8.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 25.356,
+    "emergency": false
+  },
+  {
+    "sim_step": 9.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 27.571,
+    "emergency": false
+  },
+  {
+    "sim_step": 10.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 24.453,
+    "emergency": false
+  },
+  {
+    "sim_step": 11.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 27.129,
+    "emergency": false
+  },
+  {
+    "sim_step": 12.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 24.441,
+    "emergency": false
+  },
+  {
+    "sim_step": 13.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 26.184,
+    "emergency": false
+  },
+  {
+    "sim_step": 14.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 26.673,
+    "emergency": false
+  },
+  {
+    "sim_step": 15.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 23.395,
+    "emergency": false
+  },
+  {
+    "sim_step": 16.0,
+    "junction": "B1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 30.965,
+    "emergency": false
+  },
+  {
+    "sim_step": 17.0,
+    "junction": "B1",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 28.25,
+    "emergency": false
+  },
+  {
+    "sim_step": 18.0,
+    "junction": "B1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 30.451,
+    "emergency": false
+  },
+  {
+    "sim_step": 19.0,
+    "junction": "B1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 28.367,
+    "emergency": false
+  },
+  {
+    "sim_step": 20.0,
+    "junction": "B1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 27.952,
+    "emergency": false
+  },
+  {
+    "sim_step": 21.0,
+    "junction": "B1",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 26.306,
+    "emergency": false
+  },
+  {
+    "sim_step": 22.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 19.699,
+    "emergency": false
+  },
+  {
+    "sim_step": 23.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 26.078,
+    "emergency": false
+  },
+  {
+    "sim_step": 24.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 27.366,
+    "emergency": false
+  },
+  {
+    "sim_step": 25.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 24.053,
+    "emergency": false
+  },
+  {
+    "sim_step": 26.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 25.077,
+    "emergency": false
+  },
+  {
+    "sim_step": 27.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 23.393,
+    "emergency": false
+  },
+  {
+    "sim_step": 28.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 20.752,
+    "emergency": false
+  },
+  {
+    "sim_step": 29.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 30.798,
+    "emergency": false
+  },
+  {
+    "sim_step": 30.0,
+    "junction": "B1",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 23.92,
+    "emergency": false
+  },
+  {
+    "sim_step": 31.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 24.683,
+    "emergency": false
+  },
+  {
+    "sim_step": 32.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 27.463,
+    "emergency": false
+  },
+  {
+    "sim_step": 33.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 11.757,
+    "emergency": false
+  },
+  {
+    "sim_step": 34.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 26.334,
+    "emergency": false
+  },
+  {
+    "sim_step": 35.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 31.866,
+    "emergency": false
+  },
+  {
+    "sim_step": 36.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 25.827,
+    "emergency": false
+  },
+  {
+    "sim_step": 37.0,
+    "junction": "B1",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 23.907,
+    "emergency": false
+  },
+  {
+    "sim_step": 38.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 15.371,
+    "emergency": false
+  },
+  {
+    "sim_step": 39.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 27.591,
+    "emergency": false
+  },
+  {
+    "sim_step": 40.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 26.245,
+    "emergency": false
+  },
+  {
+    "sim_step": 41.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 25.986,
+    "emergency": false
+  },
+  {
+    "sim_step": 42.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 23.484,
+    "emergency": false
+  },
+  {
+    "sim_step": 43.0,
+    "junction": "B1",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 26.779,
+    "emergency": false
+  },
+  {
+    "sim_step": 44.0,
+    "junction": "B1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 31.575,
+    "emergency": false
+  },
+  {
+    "sim_step": 45.0,
+    "junction": "B1",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 25.203,
+    "emergency": false
+  },
+  {
+    "sim_step": 46.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 31.888,
+    "emergency": false
+  },
+  {
+    "sim_step": 47.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 28.04,
+    "emergency": false
+  },
+  {
+    "sim_step": 48.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 27.897,
+    "emergency": false
+  },
+  {
+    "sim_step": 49.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 30.79,
+    "emergency": false
+  },
+  {
+    "sim_step": 50.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 28.378,
+    "emergency": false
+  },
+  {
+    "sim_step": 51.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 25.313,
+    "emergency": false
+  },
+  {
+    "sim_step": 52.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 24.33,
+    "emergency": false
+  },
+  {
+    "sim_step": 53.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 32.822,
+    "emergency": false
+  },
+  {
+    "sim_step": 54.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 24.966,
+    "emergency": false
+  },
+  {
+    "sim_step": 55.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 24.538,
+    "emergency": false
+  },
+  {
+    "sim_step": 56.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 32.53,
+    "emergency": false
+  },
+  {
+    "sim_step": 57.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 20.154,
+    "emergency": false
+  },
+  {
+    "sim_step": 58.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 31.458,
+    "emergency": false
+  },
+  {
+    "sim_step": 59.0,
+    "junction": "B1",
+    "queue": 19,
+    "duration": 45,
+    "latency_ms": 12.885,
+    "emergency": false
+  },
+  {
+    "sim_step": 60.0,
+    "junction": "B1",
+    "queue": 21,
+    "duration": 57,
+    "latency_ms": 32.142,
+    "emergency": false
+  },
+  {
+    "sim_step": 61.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 26.534,
+    "emergency": false
+  },
+  {
+    "sim_step": 62.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 33.132,
+    "emergency": false
+  },
+  {
+    "sim_step": 63.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 27.647,
+    "emergency": false
+  },
+  {
+    "sim_step": 64.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 31.798,
+    "emergency": false
+  },
+  {
+    "sim_step": 65.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 20.086,
+    "emergency": false
+  },
+  {
+    "sim_step": 66.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 30.793,
+    "emergency": false
+  },
+  {
+    "sim_step": 67.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 27.227,
+    "emergency": false
+  },
+  {
+    "sim_step": 68.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 13.568,
+    "emergency": false
+  },
+  {
+    "sim_step": 69.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 32.067,
+    "emergency": false
+  },
+  {
+    "sim_step": 70.0,
+    "junction": "B1",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 34.549,
+    "emergency": false
+  },
+  {
+    "sim_step": 71.0,
+    "junction": "B1",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 22.316,
+    "emergency": false
+  },
+  {
+    "sim_step": 72.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 33.618,
+    "emergency": false
+  },
+  {
+    "sim_step": 73.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 33.359,
+    "emergency": false
+  },
+  {
+    "sim_step": 74.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 31.402,
+    "emergency": false
+  },
+  {
+    "sim_step": 75.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 13.48,
+    "emergency": false
+  },
+  {
+    "sim_step": 76.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 29.54,
+    "emergency": false
+  },
+  {
+    "sim_step": 77.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 30.811,
+    "emergency": false
+  },
+  {
+    "sim_step": 78.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 43.572,
+    "emergency": false
+  },
+  {
+    "sim_step": 79.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 35.607,
+    "emergency": false
+  },
+  {
+    "sim_step": 80.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 14.097,
+    "emergency": false
+  },
+  {
+    "sim_step": 81.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 36.022,
+    "emergency": false
+  },
+  {
+    "sim_step": 82.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 29.892,
+    "emergency": false
+  },
+  {
+    "sim_step": 83.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 21.332,
+    "emergency": false
+  },
+  {
+    "sim_step": 84.0,
+    "junction": "B1",
+    "queue": 29,
+    "duration": 60,
+    "latency_ms": 18.451,
+    "emergency": false
+  },
+  {
+    "sim_step": 85.0,
+    "junction": "B1",
+    "queue": 31,
+    "duration": 60,
+    "latency_ms": 21.064,
+    "emergency": false
+  },
+  {
+    "sim_step": 86.0,
+    "junction": "B1",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 19.891,
+    "emergency": false
+  },
+  {
+    "sim_step": 87.0,
+    "junction": "B1",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 23.18,
+    "emergency": false
+  },
+  {
+    "sim_step": 88.0,
+    "junction": "B1",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 19.079,
+    "emergency": false
+  },
+  {
+    "sim_step": 89.0,
+    "junction": "B1",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 21.749,
+    "emergency": false
+  },
+  {
+    "sim_step": 90.0,
+    "junction": "B1",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 22.418,
+    "emergency": false
+  },
+  {
+    "sim_step": 91.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 18.71,
+    "emergency": false
+  },
+  {
+    "sim_step": 92.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 22.847,
+    "emergency": false
+  },
+  {
+    "sim_step": 93.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 14.689,
+    "emergency": false
+  },
+  {
+    "sim_step": 94.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 36.825,
+    "emergency": false
+  },
+  {
+    "sim_step": 95.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 39.874,
+    "emergency": false
+  },
+  {
+    "sim_step": 96.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 21.611,
+    "emergency": false
+  },
+  {
+    "sim_step": 97.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 29.3,
+    "emergency": false
+  },
+  {
+    "sim_step": 98.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 40.448,
+    "emergency": false
+  },
+  {
+    "sim_step": 99.0,
+    "junction": "B1",
+    "queue": 39,
+    "duration": 60,
+    "latency_ms": 38.993,
+    "emergency": false
+  },
+  {
+    "sim_step": 100.0,
+    "junction": "B1",
+    "queue": 41,
+    "duration": 60,
+    "latency_ms": 24.656,
+    "emergency": false
+  },
+  {
+    "sim_step": 101.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 33.009,
+    "emergency": false
+  },
+  {
+    "sim_step": 102.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 35.775,
+    "emergency": false
+  },
+  {
+    "sim_step": 103.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 25.121,
+    "emergency": false
+  },
+  {
+    "sim_step": 104.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 27.18,
+    "emergency": false
+  },
+  {
+    "sim_step": 105.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 26.888,
+    "emergency": false
+  },
+  {
+    "sim_step": 106.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 28.204,
+    "emergency": false
+  },
+  {
+    "sim_step": 107.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 35.998,
+    "emergency": false
+  },
+  {
+    "sim_step": 108.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 16.705,
+    "emergency": false
+  },
+  {
+    "sim_step": 109.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 29.279,
+    "emergency": false
+  },
+  {
+    "sim_step": 110.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 24.419,
+    "emergency": false
+  },
+  {
+    "sim_step": 111.0,
+    "junction": "B1",
+    "queue": 44,
+    "duration": 60,
+    "latency_ms": 24.059,
+    "emergency": false
+  },
+  {
+    "sim_step": 112.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 33.108,
+    "emergency": false
+  },
+  {
+    "sim_step": 113.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 31.86,
+    "emergency": false
+  },
+  {
+    "sim_step": 114.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 19.58,
+    "emergency": false
+  },
+  {
+    "sim_step": 115.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 21.511,
+    "emergency": false
+  },
+  {
+    "sim_step": 116.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 41.166,
+    "emergency": false
+  },
+  {
+    "sim_step": 117.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 41.763,
+    "emergency": false
+  },
+  {
+    "sim_step": 118.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 25.997,
+    "emergency": false
+  },
+  {
+    "sim_step": 119.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 36.481,
+    "emergency": false
+  },
+  {
+    "sim_step": 120.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 41.641,
+    "emergency": false
+  },
+  {
+    "sim_step": 121.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 22.504,
+    "emergency": false
+  },
+  {
+    "sim_step": 122.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 16.965,
+    "emergency": false
+  },
+  {
+    "sim_step": 123.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 41.185,
+    "emergency": false
+  },
+  {
+    "sim_step": 124.0,
+    "junction": "B1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 18.035,
+    "emergency": false
+  },
+  {
+    "sim_step": 125.0,
+    "junction": "B1",
+    "queue": 51,
+    "duration": 60,
+    "latency_ms": 43.027,
+    "emergency": false
+  },
+  {
+    "sim_step": 126.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 25.894,
+    "emergency": false
+  },
+  {
+    "sim_step": 127.0,
+    "junction": "B1",
+    "queue": 49,
+    "duration": 60,
+    "latency_ms": 23.21,
+    "emergency": false
+  },
+  {
+    "sim_step": 128.0,
+    "junction": "B1",
+    "queue": 52,
+    "duration": 60,
+    "latency_ms": 28.674,
+    "emergency": false
+  },
+  {
+    "sim_step": 129.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 36.688,
+    "emergency": false
+  },
+  {
+    "sim_step": 130.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 20.877,
+    "emergency": false
+  },
+  {
+    "sim_step": 131.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 23.465,
+    "emergency": false
+  },
+  {
+    "sim_step": 132.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 42.549,
+    "emergency": false
+  },
+  {
+    "sim_step": 133.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 26.386,
+    "emergency": false
+  },
+  {
+    "sim_step": 134.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 25.274,
+    "emergency": false
+  },
+  {
+    "sim_step": 135.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 32.772,
+    "emergency": false
+  },
+  {
+    "sim_step": 136.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 22.683,
+    "emergency": false
+  },
+  {
+    "sim_step": 137.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 18.509,
+    "emergency": false
+  },
+  {
+    "sim_step": 138.0,
+    "junction": "B1",
+    "queue": 54,
+    "duration": 60,
+    "latency_ms": 20.912,
+    "emergency": false
+  },
+  {
+    "sim_step": 139.0,
+    "junction": "B1",
+    "queue": 57,
+    "duration": 60,
+    "latency_ms": 18.453,
+    "emergency": false
+  },
+  {
+    "sim_step": 140.0,
+    "junction": "B1",
+    "queue": 57,
+    "duration": 60,
+    "latency_ms": 49.601,
+    "emergency": false
+  },
+  {
+    "sim_step": 141.0,
+    "junction": "B1",
+    "queue": 57,
+    "duration": 60,
+    "latency_ms": 34.867,
+    "emergency": false
+  },
+  {
+    "sim_step": 142.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 20.548,
+    "emergency": false
+  },
+  {
+    "sim_step": 143.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 16.736,
+    "emergency": false
+  },
+  {
+    "sim_step": 144.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 42.008,
+    "emergency": false
+  },
+  {
+    "sim_step": 145.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 22.939,
+    "emergency": false
+  },
+  {
+    "sim_step": 146.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 16.422,
+    "emergency": false
+  },
+  {
+    "sim_step": 147.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 39.989,
+    "emergency": false
+  },
+  {
+    "sim_step": 148.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 48.135,
+    "emergency": false
+  },
+  {
+    "sim_step": 149.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 38.846,
+    "emergency": false
+  },
+  {
+    "sim_step": 150.0,
+    "junction": "B1",
+    "queue": 59,
+    "duration": 60,
+    "latency_ms": 37.254,
+    "emergency": false
+  },
+  {
+    "sim_step": 151.0,
+    "junction": "B1",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 17.636,
+    "emergency": false
+  },
+  {
+    "sim_step": 152.0,
+    "junction": "B1",
+    "queue": 62,
+    "duration": 60,
+    "latency_ms": 21.322,
+    "emergency": false
+  },
+  {
+    "sim_step": 153.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 50.641,
+    "emergency": false
+  },
+  {
+    "sim_step": 154.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 17.417,
+    "emergency": false
+  },
+  {
+    "sim_step": 155.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 33.135,
+    "emergency": false
+  },
+  {
+    "sim_step": 156.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 47.747,
+    "emergency": false
+  },
+  {
+    "sim_step": 157.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 51.162,
+    "emergency": false
+  },
+  {
+    "sim_step": 158.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 50.332,
+    "emergency": false
+  },
+  {
+    "sim_step": 159.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 51.586,
+    "emergency": false
+  },
+  {
+    "sim_step": 160.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 43.522,
+    "emergency": false
+  },
+  {
+    "sim_step": 161.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 45.364,
+    "emergency": false
+  },
+  {
+    "sim_step": 162.0,
+    "junction": "B1",
+    "queue": 64,
+    "duration": 60,
+    "latency_ms": 50.747,
+    "emergency": false
+  },
+  {
+    "sim_step": 163.0,
+    "junction": "B1",
+    "queue": 69,
+    "duration": 60,
+    "latency_ms": 40.653,
+    "emergency": false
+  },
+  {
+    "sim_step": 164.0,
+    "junction": "B1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 47.64,
+    "emergency": false
+  },
+  {
+    "sim_step": 165.0,
+    "junction": "B1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 35.572,
+    "emergency": false
+  },
+  {
+    "sim_step": 166.0,
+    "junction": "B1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 49.492,
+    "emergency": false
+  },
+  {
+    "sim_step": 167.0,
+    "junction": "B1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 31.666,
+    "emergency": false
+  },
+  {
+    "sim_step": 168.0,
+    "junction": "B1",
+    "queue": 72,
+    "duration": 60,
+    "latency_ms": 18.465,
+    "emergency": false
+  },
+  {
+    "sim_step": 169.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 51.886,
+    "emergency": false
+  },
+  {
+    "sim_step": 170.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 19.155,
+    "emergency": false
+  },
+  {
+    "sim_step": 171.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 35.601,
+    "emergency": false
+  },
+  {
+    "sim_step": 172.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 49.264,
+    "emergency": false
+  },
+  {
+    "sim_step": 173.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 38.773,
+    "emergency": false
+  },
+  {
+    "sim_step": 174.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 50.233,
+    "emergency": false
+  },
+  {
+    "sim_step": 175.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 17.21,
+    "emergency": false
+  },
+  {
+    "sim_step": 176.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 17.713,
+    "emergency": false
+  },
+  {
+    "sim_step": 177.0,
+    "junction": "B1",
+    "queue": 74,
+    "duration": 60,
+    "latency_ms": 38.157,
+    "emergency": false
+  },
+  {
+    "sim_step": 178.0,
+    "junction": "B1",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 23.554,
+    "emergency": false
+  },
+  {
+    "sim_step": 179.0,
+    "junction": "B1",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 25.155,
+    "emergency": false
+  },
+  {
+    "sim_step": 180.0,
+    "junction": "B1",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 52.369,
+    "emergency": false
+  },
+  {
+    "sim_step": 181.0,
+    "junction": "B1",
+    "queue": 77,
+    "duration": 60,
+    "latency_ms": 28.688,
+    "emergency": false
+  },
+  {
+    "sim_step": 182.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 23.028,
+    "emergency": false
+  },
+  {
+    "sim_step": 183.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 23.47,
+    "emergency": false
+  },
+  {
+    "sim_step": 184.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 18.577,
+    "emergency": false
+  },
+  {
+    "sim_step": 185.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 30.302,
+    "emergency": false
+  },
+  {
+    "sim_step": 186.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 37.746,
+    "emergency": false
+  },
+  {
+    "sim_step": 187.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 49.592,
+    "emergency": false
+  },
+  {
+    "sim_step": 188.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 45.404,
+    "emergency": false
+  },
+  {
+    "sim_step": 189.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 30.44,
+    "emergency": false
+  },
+  {
+    "sim_step": 190.0,
+    "junction": "B1",
+    "queue": 79,
+    "duration": 60,
+    "latency_ms": 45.001,
+    "emergency": false
+  },
+  {
+    "sim_step": 191.0,
+    "junction": "B1",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 48.436,
+    "emergency": false
+  },
+  {
+    "sim_step": 192.0,
+    "junction": "B1",
+    "queue": 81,
+    "duration": 60,
+    "latency_ms": 17.673,
+    "emergency": false
+  },
+  {
+    "sim_step": 193.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 19.534,
+    "emergency": false
+  },
+  {
+    "sim_step": 194.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 33.162,
+    "emergency": false
+  },
+  {
+    "sim_step": 195.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 54.227,
+    "emergency": false
+  },
+  {
+    "sim_step": 196.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 29.304,
+    "emergency": false
+  },
+  {
+    "sim_step": 197.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 19.467,
+    "emergency": false
+  },
+  {
+    "sim_step": 198.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 38.211,
+    "emergency": false
+  },
+  {
+    "sim_step": 199.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 26.687,
+    "emergency": false
+  },
+  {
+    "sim_step": 200.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 50.633,
+    "emergency": false
+  },
+  {
+    "sim_step": 201.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 32.239,
+    "emergency": false
+  },
+  {
+    "sim_step": 202.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 53.035,
+    "emergency": false
+  },
+  {
+    "sim_step": 203.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 23.167,
+    "emergency": false
+  },
+  {
+    "sim_step": 204.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 39.652,
+    "emergency": false
+  },
+  {
+    "sim_step": 205.0,
+    "junction": "B1",
+    "queue": 84,
+    "duration": 60,
+    "latency_ms": 26.702,
+    "emergency": false
+  },
+  {
+    "sim_step": 206.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 19.887,
+    "emergency": false
+  },
+  {
+    "sim_step": 207.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 53.967,
+    "emergency": false
+  },
+  {
+    "sim_step": 208.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 44.158,
+    "emergency": false
+  },
+  {
+    "sim_step": 209.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 58.428,
+    "emergency": false
+  },
+  {
+    "sim_step": 210.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 55.913,
+    "emergency": false
+  },
+  {
+    "sim_step": 211.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 53.575,
+    "emergency": false
+  },
+  {
+    "sim_step": 212.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 24.339,
+    "emergency": false
+  },
+  {
+    "sim_step": 213.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 31.2,
+    "emergency": false
+  },
+  {
+    "sim_step": 214.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 60.5,
+    "emergency": false
+  },
+  {
+    "sim_step": 215.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 22.447,
+    "emergency": false
+  },
+  {
+    "sim_step": 216.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 19.581,
+    "emergency": false
+  },
+  {
+    "sim_step": 217.0,
+    "junction": "B1",
+    "queue": 89,
+    "duration": 60,
+    "latency_ms": 53.27,
+    "emergency": false
+  },
+  {
+    "sim_step": 218.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 41.692,
+    "emergency": false
+  },
+  {
+    "sim_step": 219.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 48.512,
+    "emergency": false
+  },
+  {
+    "sim_step": 220.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 56.931,
+    "emergency": false
+  },
+  {
+    "sim_step": 221.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 42.594,
+    "emergency": false
+  },
+  {
+    "sim_step": 222.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 22.463,
+    "emergency": false
+  },
+  {
+    "sim_step": 223.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 20.161,
+    "emergency": false
+  },
+  {
+    "sim_step": 224.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 38.92,
+    "emergency": false
+  },
+  {
+    "sim_step": 225.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 44.683,
+    "emergency": false
+  },
+  {
+    "sim_step": 226.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 67.142,
+    "emergency": false
+  },
+  {
+    "sim_step": 227.0,
+    "junction": "B1",
+    "queue": 94,
+    "duration": 60,
+    "latency_ms": 35.286,
+    "emergency": false
+  },
+  {
+    "sim_step": 1.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.332,
+    "emergency": false
+  },
+  {
+    "sim_step": 2.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.398,
+    "emergency": false
+  },
+  {
+    "sim_step": 3.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.75,
+    "emergency": false
+  },
+  {
+    "sim_step": 4.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 18.371,
+    "emergency": false
+  },
+  {
+    "sim_step": 5.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.173,
+    "emergency": false
+  },
+  {
+    "sim_step": 6.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.983,
+    "emergency": false
+  },
+  {
+    "sim_step": 7.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.868,
+    "emergency": false
+  },
+  {
+    "sim_step": 8.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.281,
+    "emergency": false
+  },
+  {
+    "sim_step": 9.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.37,
+    "emergency": false
+  },
+  {
+    "sim_step": 10.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.87,
+    "emergency": false
+  },
+  {
+    "sim_step": 11.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.494,
+    "emergency": false
+  },
+  {
+    "sim_step": 12.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.324,
+    "emergency": false
+  },
+  {
+    "sim_step": 13.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.328,
+    "emergency": false
+  },
+  {
+    "sim_step": 14.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.487,
+    "emergency": false
+  },
+  {
+    "sim_step": 15.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.733,
+    "emergency": false
+  },
+  {
+    "sim_step": 16.0,
+    "junction": "B2",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.618,
+    "emergency": false
+  },
+  {
+    "sim_step": 17.0,
+    "junction": "B2",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 13.375,
+    "emergency": false
+  },
+  {
+    "sim_step": 18.0,
+    "junction": "B2",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 16.503,
+    "emergency": false
+  },
+  {
+    "sim_step": 19.0,
+    "junction": "B2",
+    "queue": 2,
+    "duration": 25,
+    "latency_ms": 16.353,
+    "emergency": false
+  },
+  {
+    "sim_step": 20.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 16.002,
+    "emergency": false
+  },
+  {
+    "sim_step": 21.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 14.118,
+    "emergency": false
+  },
+  {
+    "sim_step": 22.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.865,
+    "emergency": false
+  },
+  {
+    "sim_step": 23.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 14.857,
+    "emergency": false
+  },
+  {
+    "sim_step": 24.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 16.289,
+    "emergency": false
+  },
+  {
+    "sim_step": 25.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.841,
+    "emergency": false
+  },
+  {
+    "sim_step": 26.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.816,
+    "emergency": false
+  },
+  {
+    "sim_step": 27.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 16.665,
+    "emergency": false
+  },
+  {
+    "sim_step": 28.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 14.467,
+    "emergency": false
+  },
+  {
+    "sim_step": 29.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.565,
+    "emergency": false
+  },
+  {
+    "sim_step": 30.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 13.236,
+    "emergency": false
+  },
+  {
+    "sim_step": 31.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.763,
+    "emergency": false
+  },
+  {
+    "sim_step": 32.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 15.666,
+    "emergency": false
+  },
+  {
+    "sim_step": 33.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 12.293,
+    "emergency": false
+  },
+  {
+    "sim_step": 34.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 16.018,
+    "emergency": false
+  },
+  {
+    "sim_step": 35.0,
+    "junction": "B2",
+    "queue": 4,
+    "duration": 25,
+    "latency_ms": 17.261,
+    "emergency": false
+  },
+  {
+    "sim_step": 36.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 16.273,
+    "emergency": false
+  },
+  {
+    "sim_step": 37.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 13.486,
+    "emergency": false
+  },
+  {
+    "sim_step": 38.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 9.592,
+    "emergency": false
+  },
+  {
+    "sim_step": 39.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 15.537,
+    "emergency": false
+  },
+  {
+    "sim_step": 40.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 17.077,
+    "emergency": false
+  },
+  {
+    "sim_step": 41.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 15.029,
+    "emergency": false
+  },
+  {
+    "sim_step": 42.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 16.552,
+    "emergency": false
+  },
+  {
+    "sim_step": 43.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 15.131,
+    "emergency": false
+  },
+  {
+    "sim_step": 44.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 17.237,
+    "emergency": false
+  },
+  {
+    "sim_step": 45.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 19.379,
+    "emergency": false
+  },
+  {
+    "sim_step": 46.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 15.476,
+    "emergency": false
+  },
+  {
+    "sim_step": 47.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 17.838,
+    "emergency": false
+  },
+  {
+    "sim_step": 48.0,
+    "junction": "B2",
+    "queue": 6,
+    "duration": 35,
+    "latency_ms": 14.406,
+    "emergency": false
+  },
+  {
+    "sim_step": 49.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.402,
+    "emergency": false
+  },
+  {
+    "sim_step": 50.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.422,
+    "emergency": false
+  },
+  {
+    "sim_step": 51.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 11.569,
+    "emergency": false
+  },
+  {
+    "sim_step": 52.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 12.079,
+    "emergency": false
+  },
+  {
+    "sim_step": 53.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 20.111,
+    "emergency": false
+  },
+  {
+    "sim_step": 54.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.76,
+    "emergency": false
+  },
+  {
+    "sim_step": 55.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 15.382,
+    "emergency": false
+  },
+  {
+    "sim_step": 56.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 18.986,
+    "emergency": false
+  },
+  {
+    "sim_step": 57.0,
+    "junction": "B2",
+    "queue": 8,
+    "duration": 35,
+    "latency_ms": 13.439,
+    "emergency": false
+  },
+  {
+    "sim_step": 58.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.809,
+    "emergency": false
+  },
+  {
+    "sim_step": 59.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 8.677,
+    "emergency": false
+  },
+  {
+    "sim_step": 60.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 14.62,
+    "emergency": false
+  },
+  {
+    "sim_step": 61.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.843,
+    "emergency": false
+  },
+  {
+    "sim_step": 62.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 18.561,
+    "emergency": false
+  },
+  {
+    "sim_step": 63.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.82,
+    "emergency": false
+  },
+  {
+    "sim_step": 64.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.431,
+    "emergency": false
+  },
+  {
+    "sim_step": 65.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 9.282,
+    "emergency": false
+  },
+  {
+    "sim_step": 66.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 18.31,
+    "emergency": false
+  },
+  {
+    "sim_step": 67.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 16.238,
+    "emergency": false
+  },
+  {
+    "sim_step": 68.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 8.368,
+    "emergency": false
+  },
+  {
+    "sim_step": 69.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 16.756,
+    "emergency": false
+  },
+  {
+    "sim_step": 70.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.669,
+    "emergency": false
+  },
+  {
+    "sim_step": 71.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 15.94,
+    "emergency": false
+  },
+  {
+    "sim_step": 72.0,
+    "junction": "B2",
+    "queue": 10,
+    "duration": 45,
+    "latency_ms": 17.937,
+    "emergency": false
+  },
+  {
+    "sim_step": 73.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 14.821,
+    "emergency": false
+  },
+  {
+    "sim_step": 74.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 18.92,
+    "emergency": false
+  },
+  {
+    "sim_step": 75.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 8.671,
+    "emergency": false
+  },
+  {
+    "sim_step": 76.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 15.134,
+    "emergency": false
+  },
+  {
+    "sim_step": 77.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 22.612,
+    "emergency": false
+  },
+  {
+    "sim_step": 78.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 22.381,
+    "emergency": false
+  },
+  {
+    "sim_step": 79.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 15.472,
+    "emergency": false
+  },
+  {
+    "sim_step": 80.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 9.949,
+    "emergency": false
+  },
+  {
+    "sim_step": 81.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 16.215,
+    "emergency": false
+  },
+  {
+    "sim_step": 82.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 12.832,
+    "emergency": false
+  },
+  {
+    "sim_step": 83.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 10.847,
+    "emergency": false
+  },
+  {
+    "sim_step": 84.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 11.037,
+    "emergency": false
+  },
+  {
+    "sim_step": 85.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 9.007,
+    "emergency": false
+  },
+  {
+    "sim_step": 86.0,
+    "junction": "B2",
+    "queue": 12,
+    "duration": 45,
+    "latency_ms": 13.29,
+    "emergency": false
+  },
+  {
+    "sim_step": 87.0,
+    "junction": "B2",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 11.615,
+    "emergency": false
+  },
+  {
+    "sim_step": 88.0,
+    "junction": "B2",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 11.738,
+    "emergency": false
+  },
+  {
+    "sim_step": 89.0,
+    "junction": "B2",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 11.481,
+    "emergency": false
+  },
+  {
+    "sim_step": 90.0,
+    "junction": "B2",
+    "queue": 14,
+    "duration": 45,
+    "latency_ms": 8.604,
+    "emergency": false
+  },
+  {
+    "sim_step": 91.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 10.491,
+    "emergency": false
+  },
+  {
+    "sim_step": 92.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 13.595,
+    "emergency": false
+  },
+  {
+    "sim_step": 93.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 10.018,
+    "emergency": false
+  },
+  {
+    "sim_step": 94.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 20.775,
+    "emergency": false
+  },
+  {
+    "sim_step": 95.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 20.496,
+    "emergency": false
+  },
+  {
+    "sim_step": 96.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 12.793,
+    "emergency": false
+  },
+  {
+    "sim_step": 97.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 15.839,
+    "emergency": false
+  },
+  {
+    "sim_step": 98.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 20.696,
+    "emergency": false
+  },
+  {
+    "sim_step": 99.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 16.776,
+    "emergency": false
+  },
+  {
+    "sim_step": 100.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 16.243,
+    "emergency": false
+  },
+  {
+    "sim_step": 101.0,
+    "junction": "B2",
+    "queue": 16,
+    "duration": 45,
+    "latency_ms": 13.996,
+    "emergency": false
+  },
+  {
+    "sim_step": 102.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 21.488,
+    "emergency": false
+  },
+  {
+    "sim_step": 103.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 13.555,
+    "emergency": false
+  },
+  {
+    "sim_step": 104.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 14.608,
+    "emergency": false
+  },
+  {
+    "sim_step": 105.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 16.287,
+    "emergency": false
+  },
+  {
+    "sim_step": 106.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 15.002,
+    "emergency": false
+  },
+  {
+    "sim_step": 107.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 21.354,
+    "emergency": false
+  },
+  {
+    "sim_step": 108.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 9.139,
+    "emergency": false
+  },
+  {
+    "sim_step": 109.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 14.839,
+    "emergency": false
+  },
+  {
+    "sim_step": 110.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 14.122,
+    "emergency": false
+  },
+  {
+    "sim_step": 111.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 12.849,
+    "emergency": false
+  },
+  {
+    "sim_step": 112.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 20.806,
+    "emergency": false
+  },
+  {
+    "sim_step": 113.0,
+    "junction": "B2",
+    "queue": 18,
+    "duration": 45,
+    "latency_ms": 11.882,
+    "emergency": false
+  },
+  {
+    "sim_step": 114.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 11.52,
+    "emergency": false
+  },
+  {
+    "sim_step": 115.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 10.525,
+    "emergency": false
+  },
+  {
+    "sim_step": 116.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 21.247,
+    "emergency": false
+  },
+  {
+    "sim_step": 117.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 18.38,
+    "emergency": false
+  },
+  {
+    "sim_step": 118.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 14.916,
+    "emergency": false
+  },
+  {
+    "sim_step": 119.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 22.227,
+    "emergency": false
+  },
+  {
+    "sim_step": 120.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 22.088,
+    "emergency": false
+  },
+  {
+    "sim_step": 121.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 12.153,
+    "emergency": false
+  },
+  {
+    "sim_step": 122.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 14.093,
+    "emergency": false
+  },
+  {
+    "sim_step": 123.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 22.012,
+    "emergency": false
+  },
+  {
+    "sim_step": 124.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 10.985,
+    "emergency": false
+  },
+  {
+    "sim_step": 125.0,
+    "junction": "B2",
+    "queue": 20,
+    "duration": 55,
+    "latency_ms": 17.948,
+    "emergency": false
+  },
+  {
+    "sim_step": 126.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 13.666,
+    "emergency": false
+  },
+  {
+    "sim_step": 127.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 15.188,
+    "emergency": false
+  },
+  {
+    "sim_step": 128.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 20.282,
+    "emergency": false
+  },
+  {
+    "sim_step": 129.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 18.829,
+    "emergency": false
+  },
+  {
+    "sim_step": 130.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 10.153,
+    "emergency": false
+  },
+  {
+    "sim_step": 131.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 21.154,
+    "emergency": false
+  },
+  {
+    "sim_step": 132.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 19.995,
+    "emergency": false
+  },
+  {
+    "sim_step": 133.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 14.794,
+    "emergency": false
+  },
+  {
+    "sim_step": 134.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 13.571,
+    "emergency": false
+  },
+  {
+    "sim_step": 135.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 13.452,
+    "emergency": false
+  },
+  {
+    "sim_step": 136.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 10.586,
+    "emergency": false
+  },
+  {
+    "sim_step": 137.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 10.168,
+    "emergency": false
+  },
+  {
+    "sim_step": 138.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 10.571,
+    "emergency": false
+  },
+  {
+    "sim_step": 139.0,
+    "junction": "B2",
+    "queue": 22,
+    "duration": 59,
+    "latency_ms": 13.89,
+    "emergency": false
+  },
+  {
+    "sim_step": 140.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 21.985,
+    "emergency": false
+  },
+  {
+    "sim_step": 141.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 15.178,
+    "emergency": false
+  },
+  {
+    "sim_step": 142.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 12.187,
+    "emergency": false
+  },
+  {
+    "sim_step": 143.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 10.479,
+    "emergency": false
+  },
+  {
+    "sim_step": 144.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 21.932,
+    "emergency": false
+  },
+  {
+    "sim_step": 145.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 13.707,
+    "emergency": false
+  },
+  {
+    "sim_step": 146.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 19.902,
+    "emergency": false
+  },
+  {
+    "sim_step": 147.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 19.843,
+    "emergency": false
+  },
+  {
+    "sim_step": 148.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 26.386,
+    "emergency": false
+  },
+  {
+    "sim_step": 149.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 27.403,
+    "emergency": false
+  },
+  {
+    "sim_step": 150.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 22.935,
+    "emergency": false
+  },
+  {
+    "sim_step": 151.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 10.521,
+    "emergency": false
+  },
+  {
+    "sim_step": 152.0,
+    "junction": "B2",
+    "queue": 24,
+    "duration": 60,
+    "latency_ms": 17.225,
+    "emergency": false
+  },
+  {
+    "sim_step": 153.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 19.259,
+    "emergency": false
+  },
+  {
+    "sim_step": 154.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 10.744,
+    "emergency": false
+  },
+  {
+    "sim_step": 155.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 19.421,
+    "emergency": false
+  },
+  {
+    "sim_step": 156.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 26.026,
+    "emergency": false
+  },
+  {
+    "sim_step": 157.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 22.587,
+    "emergency": false
+  },
+  {
+    "sim_step": 158.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 25.127,
+    "emergency": false
+  },
+  {
+    "sim_step": 159.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 19.467,
+    "emergency": false
+  },
+  {
+    "sim_step": 160.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 28.785,
+    "emergency": false
+  },
+  {
+    "sim_step": 161.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 16.944,
+    "emergency": false
+  },
+  {
+    "sim_step": 162.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 25.786,
+    "emergency": false
+  },
+  {
+    "sim_step": 163.0,
+    "junction": "B2",
+    "queue": 26,
+    "duration": 60,
+    "latency_ms": 21.743,
+    "emergency": false
+  },
+  {
+    "sim_step": 164.0,
+    "junction": "B2",
+    "queue": 28,
+    "duration": 60,
+    "latency_ms": 25.673,
+    "emergency": false
+  },
+  {
+    "sim_step": 165.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 25.159,
+    "emergency": false
+  },
+  {
+    "sim_step": 166.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 25.06,
+    "emergency": false
+  },
+  {
+    "sim_step": 167.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 17.013,
+    "emergency": false
+  },
+  {
+    "sim_step": 168.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 11.1,
+    "emergency": false
+  },
+  {
+    "sim_step": 169.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 25.841,
+    "emergency": false
+  },
+  {
+    "sim_step": 170.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 13.179,
+    "emergency": false
+  },
+  {
+    "sim_step": 171.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 26.169,
+    "emergency": false
+  },
+  {
+    "sim_step": 172.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 25.568,
+    "emergency": false
+  },
+  {
+    "sim_step": 173.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 27.334,
+    "emergency": false
+  },
+  {
+    "sim_step": 174.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 23.17,
+    "emergency": false
+  },
+  {
+    "sim_step": 175.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 10.853,
+    "emergency": false
+  },
+  {
+    "sim_step": 176.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 11.325,
+    "emergency": false
+  },
+  {
+    "sim_step": 177.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 25.621,
+    "emergency": false
+  },
+  {
+    "sim_step": 178.0,
+    "junction": "B2",
+    "queue": 30,
+    "duration": 60,
+    "latency_ms": 10.765,
+    "emergency": false
+  },
+  {
+    "sim_step": 179.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 11.542,
+    "emergency": false
+  },
+  {
+    "sim_step": 180.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 28.445,
+    "emergency": false
+  },
+  {
+    "sim_step": 181.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 15.232,
+    "emergency": false
+  },
+  {
+    "sim_step": 182.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 14.281,
+    "emergency": false
+  },
+  {
+    "sim_step": 183.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 11.692,
+    "emergency": false
+  },
+  {
+    "sim_step": 184.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 10.819,
+    "emergency": false
+  },
+  {
+    "sim_step": 185.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 17.197,
+    "emergency": false
+  },
+  {
+    "sim_step": 186.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 17.987,
+    "emergency": false
+  },
+  {
+    "sim_step": 187.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 26.054,
+    "emergency": false
+  },
+  {
+    "sim_step": 188.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 26.501,
+    "emergency": false
+  },
+  {
+    "sim_step": 189.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 22.713,
+    "emergency": false
+  },
+  {
+    "sim_step": 190.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 24.804,
+    "emergency": false
+  },
+  {
+    "sim_step": 191.0,
+    "junction": "B2",
+    "queue": 32,
+    "duration": 60,
+    "latency_ms": 24.543,
+    "emergency": false
+  },
+  {
+    "sim_step": 192.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 10.688,
+    "emergency": false
+  },
+  {
+    "sim_step": 193.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 10.525,
+    "emergency": false
+  },
+  {
+    "sim_step": 194.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 18.858,
+    "emergency": false
+  },
+  {
+    "sim_step": 195.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 22.8,
+    "emergency": false
+  },
+  {
+    "sim_step": 196.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 14.745,
+    "emergency": false
+  },
+  {
+    "sim_step": 197.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 11.0,
+    "emergency": false
+  },
+  {
+    "sim_step": 198.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 20.734,
+    "emergency": false
+  },
+  {
+    "sim_step": 199.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 13.266,
+    "emergency": false
+  },
+  {
+    "sim_step": 200.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 24.071,
+    "emergency": false
+  },
+  {
+    "sim_step": 201.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 19.318,
+    "emergency": false
+  },
+  {
+    "sim_step": 202.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 26.16,
+    "emergency": false
+  },
+  {
+    "sim_step": 203.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 11.206,
+    "emergency": false
+  },
+  {
+    "sim_step": 204.0,
+    "junction": "B2",
+    "queue": 34,
+    "duration": 60,
+    "latency_ms": 22.559,
+    "emergency": false
+  },
+  {
+    "sim_step": 205.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 11.044,
+    "emergency": false
+  },
+  {
+    "sim_step": 206.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 11.006,
+    "emergency": false
+  },
+  {
+    "sim_step": 207.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 22.924,
+    "emergency": false
+  },
+  {
+    "sim_step": 208.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 21.015,
+    "emergency": false
+  },
+  {
+    "sim_step": 209.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 27.378,
+    "emergency": false
+  },
+  {
+    "sim_step": 210.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 27.509,
+    "emergency": false
+  },
+  {
+    "sim_step": 211.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 23.21,
+    "emergency": false
+  },
+  {
+    "sim_step": 212.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 12.998,
+    "emergency": false
+  },
+  {
+    "sim_step": 213.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 26.97,
+    "emergency": false
+  },
+  {
+    "sim_step": 214.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 30.295,
+    "emergency": false
+  },
+  {
+    "sim_step": 215.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 12.392,
+    "emergency": false
+  },
+  {
+    "sim_step": 216.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 11.681,
+    "emergency": false
+  },
+  {
+    "sim_step": 217.0,
+    "junction": "B2",
+    "queue": 36,
+    "duration": 60,
+    "latency_ms": 21.694,
+    "emergency": false
+  },
+  {
+    "sim_step": 218.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 26.938,
+    "emergency": false
+  },
+  {
+    "sim_step": 219.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 24.908,
+    "emergency": false
+  },
+  {
+    "sim_step": 220.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 29.697,
+    "emergency": false
+  },
+  {
+    "sim_step": 221.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 28.964,
+    "emergency": false
+  },
+  {
+    "sim_step": 222.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 16.977,
+    "emergency": false
+  },
+  {
+    "sim_step": 223.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 11.356,
+    "emergency": false
+  },
+  {
+    "sim_step": 224.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 25.705,
+    "emergency": false
+  },
+  {
+    "sim_step": 225.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 21.4,
+    "emergency": false
+  },
+  {
+    "sim_step": 226.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 28.418,
+    "emergency": false
+  },
+  {
+    "sim_step": 227.0,
+    "junction": "B2",
+    "queue": 38,
+    "duration": 60,
+    "latency_ms": 11.432,
+    "emergency": false
+  },
+  {
+    "sim_step": 1.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.305,
+    "emergency": false
+  },
+  {
+    "sim_step": 2.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.76,
+    "emergency": false
+  },
+  {
+    "sim_step": 3.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.056,
+    "emergency": false
+  },
+  {
+    "sim_step": 4.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.369,
+    "emergency": false
+  },
+  {
+    "sim_step": 5.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.49,
+    "emergency": false
+  },
+  {
+    "sim_step": 6.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.015,
+    "emergency": false
+  },
+  {
+    "sim_step": 7.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 18.005,
+    "emergency": false
+  },
+  {
+    "sim_step": 8.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.598,
+    "emergency": false
+  },
+  {
+    "sim_step": 9.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.494,
+    "emergency": false
+  },
+  {
+    "sim_step": 10.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.207,
+    "emergency": false
+  },
+  {
+    "sim_step": 11.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.019,
+    "emergency": false
+  },
+  {
+    "sim_step": 12.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.759,
+    "emergency": false
+  },
+  {
+    "sim_step": 13.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.093,
+    "emergency": false
+  },
+  {
+    "sim_step": 14.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.308,
+    "emergency": false
+  },
+  {
+    "sim_step": 15.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.93,
+    "emergency": false
+  },
+  {
+    "sim_step": 16.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.87,
+    "emergency": false
+  },
+  {
+    "sim_step": 17.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.483,
+    "emergency": false
+  },
+  {
+    "sim_step": 18.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.254,
+    "emergency": false
+  },
+  {
+    "sim_step": 19.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.821,
+    "emergency": false
+  },
+  {
+    "sim_step": 20.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.125,
+    "emergency": false
+  },
+  {
+    "sim_step": 21.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.635,
+    "emergency": false
+  },
+  {
+    "sim_step": 22.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.611,
+    "emergency": false
+  },
+  {
+    "sim_step": 23.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.505,
+    "emergency": false
+  },
+  {
+    "sim_step": 24.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.594,
+    "emergency": false
+  },
+  {
+    "sim_step": 25.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.562,
+    "emergency": false
+  },
+  {
+    "sim_step": 26.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.413,
+    "emergency": false
+  },
+  {
+    "sim_step": 27.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.093,
+    "emergency": false
+  },
+  {
+    "sim_step": 28.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.881,
+    "emergency": false
+  },
+  {
+    "sim_step": 29.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.012,
+    "emergency": false
+  },
+  {
+    "sim_step": 30.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.704,
+    "emergency": false
+  },
+  {
+    "sim_step": 31.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.83,
+    "emergency": false
+  },
+  {
+    "sim_step": 32.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.46,
+    "emergency": false
+  },
+  {
+    "sim_step": 33.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.446,
+    "emergency": false
+  },
+  {
+    "sim_step": 34.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.659,
+    "emergency": false
+  },
+  {
+    "sim_step": 35.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.472,
+    "emergency": false
+  },
+  {
+    "sim_step": 36.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.534,
+    "emergency": false
+  },
+  {
+    "sim_step": 37.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.241,
+    "emergency": false
+  },
+  {
+    "sim_step": 38.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.318,
+    "emergency": false
+  },
+  {
+    "sim_step": 39.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.245,
+    "emergency": false
+  },
+  {
+    "sim_step": 40.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.453,
+    "emergency": false
+  },
+  {
+    "sim_step": 41.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.142,
+    "emergency": false
+  },
+  {
+    "sim_step": 42.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.563,
+    "emergency": false
+  },
+  {
+    "sim_step": 43.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.099,
+    "emergency": false
+  },
+  {
+    "sim_step": 44.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.517,
+    "emergency": false
+  },
+  {
+    "sim_step": 45.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.614,
+    "emergency": false
+  },
+  {
+    "sim_step": 46.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.198,
+    "emergency": false
+  },
+  {
+    "sim_step": 47.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.399,
+    "emergency": false
+  },
+  {
+    "sim_step": 48.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.547,
+    "emergency": false
+  },
+  {
+    "sim_step": 49.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.801,
+    "emergency": false
+  },
+  {
+    "sim_step": 50.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.038,
+    "emergency": false
+  },
+  {
+    "sim_step": 51.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.097,
+    "emergency": false
+  },
+  {
+    "sim_step": 52.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.752,
+    "emergency": false
+  },
+  {
+    "sim_step": 53.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.096,
+    "emergency": false
+  },
+  {
+    "sim_step": 54.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.619,
+    "emergency": false
+  },
+  {
+    "sim_step": 55.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.957,
+    "emergency": false
+  },
+  {
+    "sim_step": 56.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.703,
+    "emergency": false
+  },
+  {
+    "sim_step": 57.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.467,
+    "emergency": false
+  },
+  {
+    "sim_step": 58.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.945,
+    "emergency": false
+  },
+  {
+    "sim_step": 59.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.38,
+    "emergency": false
+  },
+  {
+    "sim_step": 60.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.219,
+    "emergency": false
+  },
+  {
+    "sim_step": 61.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.83,
+    "emergency": false
+  },
+  {
+    "sim_step": 62.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.266,
+    "emergency": false
+  },
+  {
+    "sim_step": 63.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.545,
+    "emergency": false
+  },
+  {
+    "sim_step": 64.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.948,
+    "emergency": false
+  },
+  {
+    "sim_step": 65.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.539,
+    "emergency": false
+  },
+  {
+    "sim_step": 66.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.842,
+    "emergency": false
+  },
+  {
+    "sim_step": 67.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.975,
+    "emergency": false
+  },
+  {
+    "sim_step": 68.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.975,
+    "emergency": false
+  },
+  {
+    "sim_step": 69.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.221,
+    "emergency": false
+  },
+  {
+    "sim_step": 70.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.089,
+    "emergency": false
+  },
+  {
+    "sim_step": 71.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.192,
+    "emergency": false
+  },
+  {
+    "sim_step": 72.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.517,
+    "emergency": false
+  },
+  {
+    "sim_step": 73.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.271,
+    "emergency": false
+  },
+  {
+    "sim_step": 74.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.6,
+    "emergency": false
+  },
+  {
+    "sim_step": 75.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.546,
+    "emergency": false
+  },
+  {
+    "sim_step": 76.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.791,
+    "emergency": false
+  },
+  {
+    "sim_step": 77.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.356,
+    "emergency": false
+  },
+  {
+    "sim_step": 78.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.076,
+    "emergency": false
+  },
+  {
+    "sim_step": 79.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.224,
+    "emergency": false
+  },
+  {
+    "sim_step": 80.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.696,
+    "emergency": false
+  },
+  {
+    "sim_step": 81.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.205,
+    "emergency": false
+  },
+  {
+    "sim_step": 82.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.805,
+    "emergency": false
+  },
+  {
+    "sim_step": 83.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.027,
+    "emergency": false
+  },
+  {
+    "sim_step": 84.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.938,
+    "emergency": false
+  },
+  {
+    "sim_step": 85.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.848,
+    "emergency": false
+  },
+  {
+    "sim_step": 86.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.885,
+    "emergency": false
+  },
+  {
+    "sim_step": 87.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.645,
+    "emergency": false
+  },
+  {
+    "sim_step": 88.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.763,
+    "emergency": false
+  },
+  {
+    "sim_step": 89.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.563,
+    "emergency": false
+  },
+  {
+    "sim_step": 90.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.292,
+    "emergency": false
+  },
+  {
+    "sim_step": 91.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.188,
+    "emergency": false
+  },
+  {
+    "sim_step": 92.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.612,
+    "emergency": false
+  },
+  {
+    "sim_step": 93.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.507,
+    "emergency": false
+  },
+  {
+    "sim_step": 94.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.642,
+    "emergency": false
+  },
+  {
+    "sim_step": 95.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.089,
+    "emergency": false
+  },
+  {
+    "sim_step": 96.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.814,
+    "emergency": false
+  },
+  {
+    "sim_step": 97.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.485,
+    "emergency": false
+  },
+  {
+    "sim_step": 98.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.819,
+    "emergency": false
+  },
+  {
+    "sim_step": 99.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.604,
+    "emergency": false
+  },
+  {
+    "sim_step": 100.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.888,
+    "emergency": false
+  },
+  {
+    "sim_step": 101.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.864,
+    "emergency": false
+  },
+  {
+    "sim_step": 102.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.689,
+    "emergency": false
+  },
+  {
+    "sim_step": 103.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.406,
+    "emergency": false
+  },
+  {
+    "sim_step": 104.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.117,
+    "emergency": false
+  },
+  {
+    "sim_step": 105.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.216,
+    "emergency": false
+  },
+  {
+    "sim_step": 106.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.476,
+    "emergency": false
+  },
+  {
+    "sim_step": 107.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.546,
+    "emergency": false
+  },
+  {
+    "sim_step": 108.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.701,
+    "emergency": false
+  },
+  {
+    "sim_step": 109.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.189,
+    "emergency": false
+  },
+  {
+    "sim_step": 110.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.681,
+    "emergency": false
+  },
+  {
+    "sim_step": 111.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.128,
+    "emergency": false
+  },
+  {
+    "sim_step": 112.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.841,
+    "emergency": false
+  },
+  {
+    "sim_step": 113.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.925,
+    "emergency": false
+  },
+  {
+    "sim_step": 114.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.429,
+    "emergency": false
+  },
+  {
+    "sim_step": 115.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.225,
+    "emergency": false
+  },
+  {
+    "sim_step": 116.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.273,
+    "emergency": false
+  },
+  {
+    "sim_step": 117.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.349,
+    "emergency": false
+  },
+  {
+    "sim_step": 118.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.689,
+    "emergency": false
+  },
+  {
+    "sim_step": 119.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.96,
+    "emergency": false
+  },
+  {
+    "sim_step": 120.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.453,
+    "emergency": false
+  },
+  {
+    "sim_step": 121.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.173,
+    "emergency": false
+  },
+  {
+    "sim_step": 122.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.848,
+    "emergency": false
+  },
+  {
+    "sim_step": 123.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.493,
+    "emergency": false
+  },
+  {
+    "sim_step": 124.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.912,
+    "emergency": false
+  },
+  {
+    "sim_step": 125.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.617,
+    "emergency": false
+  },
+  {
+    "sim_step": 126.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.261,
+    "emergency": false
+  },
+  {
+    "sim_step": 127.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.929,
+    "emergency": false
+  },
+  {
+    "sim_step": 128.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.383,
+    "emergency": false
+  },
+  {
+    "sim_step": 129.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.101,
+    "emergency": false
+  },
+  {
+    "sim_step": 130.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.308,
+    "emergency": false
+  },
+  {
+    "sim_step": 131.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.426,
+    "emergency": false
+  },
+  {
+    "sim_step": 132.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.924,
+    "emergency": false
+  },
+  {
+    "sim_step": 133.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.775,
+    "emergency": false
+  },
+  {
+    "sim_step": 134.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.466,
+    "emergency": false
+  },
+  {
+    "sim_step": 135.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.61,
+    "emergency": false
+  },
+  {
+    "sim_step": 136.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.721,
+    "emergency": false
+  },
+  {
+    "sim_step": 137.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.163,
+    "emergency": false
+  },
+  {
+    "sim_step": 138.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.586,
+    "emergency": false
+  },
+  {
+    "sim_step": 139.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.356,
+    "emergency": false
+  },
+  {
+    "sim_step": 140.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.302,
+    "emergency": false
+  },
+  {
+    "sim_step": 141.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.831,
+    "emergency": false
+  },
+  {
+    "sim_step": 142.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.992,
+    "emergency": false
+  },
+  {
+    "sim_step": 143.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.669,
+    "emergency": false
+  },
+  {
+    "sim_step": 144.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.671,
+    "emergency": false
+  },
+  {
+    "sim_step": 145.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.211,
+    "emergency": false
+  },
+  {
+    "sim_step": 146.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.476,
+    "emergency": false
+  },
+  {
+    "sim_step": 147.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.775,
+    "emergency": false
+  },
+  {
+    "sim_step": 148.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.961,
+    "emergency": false
+  },
+  {
+    "sim_step": 149.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.879,
+    "emergency": false
+  },
+  {
+    "sim_step": 150.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.847,
+    "emergency": false
+  },
+  {
+    "sim_step": 151.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.35,
+    "emergency": false
+  },
+  {
+    "sim_step": 152.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.395,
+    "emergency": false
+  },
+  {
+    "sim_step": 153.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.758,
+    "emergency": false
+  },
+  {
+    "sim_step": 154.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.567,
+    "emergency": false
+  },
+  {
+    "sim_step": 155.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.594,
+    "emergency": false
+  },
+  {
+    "sim_step": 156.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.771,
+    "emergency": false
+  },
+  {
+    "sim_step": 157.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.428,
+    "emergency": false
+  },
+  {
+    "sim_step": 158.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.501,
+    "emergency": false
+  },
+  {
+    "sim_step": 159.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.147,
+    "emergency": false
+  },
+  {
+    "sim_step": 160.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 18.107,
+    "emergency": false
+  },
+  {
+    "sim_step": 161.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.192,
+    "emergency": false
+  },
+  {
+    "sim_step": 162.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.337,
+    "emergency": false
+  },
+  {
+    "sim_step": 163.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.12,
+    "emergency": false
+  },
+  {
+    "sim_step": 164.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.952,
+    "emergency": false
+  },
+  {
+    "sim_step": 165.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.789,
+    "emergency": false
+  },
+  {
+    "sim_step": 166.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.682,
+    "emergency": false
+  },
+  {
+    "sim_step": 167.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.927,
+    "emergency": false
+  },
+  {
+    "sim_step": 168.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.067,
+    "emergency": false
+  },
+  {
+    "sim_step": 169.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.449,
+    "emergency": false
+  },
+  {
+    "sim_step": 170.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.275,
+    "emergency": false
+  },
+  {
+    "sim_step": 171.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.457,
+    "emergency": false
+  },
+  {
+    "sim_step": 172.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.567,
+    "emergency": false
+  },
+  {
+    "sim_step": 173.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.764,
+    "emergency": false
+  },
+  {
+    "sim_step": 174.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.725,
+    "emergency": false
+  },
+  {
+    "sim_step": 175.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.442,
+    "emergency": false
+  },
+  {
+    "sim_step": 176.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.87,
+    "emergency": false
+  },
+  {
+    "sim_step": 177.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.837,
+    "emergency": false
+  },
+  {
+    "sim_step": 178.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.155,
+    "emergency": false
+  },
+  {
+    "sim_step": 179.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.884,
+    "emergency": false
+  },
+  {
+    "sim_step": 180.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 17.817,
+    "emergency": false
+  },
+  {
+    "sim_step": 181.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.045,
+    "emergency": false
+  },
+  {
+    "sim_step": 182.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.793,
+    "emergency": false
+  },
+  {
+    "sim_step": 183.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.915,
+    "emergency": false
+  },
+  {
+    "sim_step": 184.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.61,
+    "emergency": false
+  },
+  {
+    "sim_step": 185.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.192,
+    "emergency": false
+  },
+  {
+    "sim_step": 186.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.39,
+    "emergency": false
+  },
+  {
+    "sim_step": 187.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.17,
+    "emergency": false
+  },
+  {
+    "sim_step": 188.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.523,
+    "emergency": false
+  },
+  {
+    "sim_step": 189.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.986,
+    "emergency": false
+  },
+  {
+    "sim_step": 190.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.258,
+    "emergency": false
+  },
+  {
+    "sim_step": 191.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.107,
+    "emergency": false
+  },
+  {
+    "sim_step": 192.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.598,
+    "emergency": false
+  },
+  {
+    "sim_step": 193.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.043,
+    "emergency": false
+  },
+  {
+    "sim_step": 194.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.2,
+    "emergency": false
+  },
+  {
+    "sim_step": 195.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.155,
+    "emergency": false
+  },
+  {
+    "sim_step": 196.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.595,
+    "emergency": false
+  },
+  {
+    "sim_step": 197.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.913,
+    "emergency": false
+  },
+  {
+    "sim_step": 198.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.468,
+    "emergency": false
+  },
+  {
+    "sim_step": 199.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.329,
+    "emergency": false
+  },
+  {
+    "sim_step": 200.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.019,
+    "emergency": false
+  },
+  {
+    "sim_step": 201.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.167,
+    "emergency": false
+  },
+  {
+    "sim_step": 202.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.788,
+    "emergency": false
+  },
+  {
+    "sim_step": 203.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.293,
+    "emergency": false
+  },
+  {
+    "sim_step": 204.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.471,
+    "emergency": false
+  },
+  {
+    "sim_step": 205.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.94,
+    "emergency": false
+  },
+  {
+    "sim_step": 206.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.705,
+    "emergency": false
+  },
+  {
+    "sim_step": 207.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 12.298,
+    "emergency": false
+  },
+  {
+    "sim_step": 208.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.648,
+    "emergency": false
+  },
+  {
+    "sim_step": 209.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.881,
+    "emergency": false
+  },
+  {
+    "sim_step": 210.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.283,
+    "emergency": false
+  },
+  {
+    "sim_step": 211.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.206,
+    "emergency": false
+  },
+  {
+    "sim_step": 212.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 10.521,
+    "emergency": false
+  },
+  {
+    "sim_step": 213.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.135,
+    "emergency": false
+  },
+  {
+    "sim_step": 214.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.94,
+    "emergency": false
+  },
+  {
+    "sim_step": 215.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.517,
+    "emergency": false
+  },
+  {
+    "sim_step": 216.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 8.277,
+    "emergency": false
+  },
+  {
+    "sim_step": 217.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.761,
+    "emergency": false
+  },
+  {
+    "sim_step": 218.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.519,
+    "emergency": false
+  },
+  {
+    "sim_step": 219.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.737,
+    "emergency": false
+  },
+  {
+    "sim_step": 220.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 15.187,
+    "emergency": false
+  },
+  {
+    "sim_step": 221.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.019,
+    "emergency": false
+  },
+  {
+    "sim_step": 222.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 11.027,
+    "emergency": false
+  },
+  {
+    "sim_step": 223.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 7.386,
+    "emergency": false
+  },
+  {
+    "sim_step": 224.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 16.342,
+    "emergency": false
+  },
+  {
+    "sim_step": 225.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 13.794,
+    "emergency": false
+  },
+  {
+    "sim_step": 226.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 14.788,
+    "emergency": false
+  },
+  {
+    "sim_step": 227.0,
+    "junction": "C1",
+    "queue": 0,
+    "duration": 15,
+    "latency_ms": 9.015,
+    "emergency": false
+  }
+]

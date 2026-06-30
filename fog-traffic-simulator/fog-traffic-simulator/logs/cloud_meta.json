@@ -1,0 +1,42 @@
+{
+  "mode": "cloud",
+  "seed": 42,
+  "duration": 300,
+  "timestamp": "2026-05-06T05:20:38.647049",
+  "total_intervals": 3,
+  "avg_latency_ms": 127.324,
+  "min_latency_ms": 127.324,
+  "max_latency_ms": 127.324,
+  "emergency_preemptions": 0,
+  "total_travel_time_veh_s": 4816.0,
+  "fuel_consumption_proxy": 226.75,
+  "avg_congestion_index": 0.3353,
+  "sim_params": {
+    "grid_size": 3,
+    "lanes_per_dir": 2,
+    "block_length": 220,
+    "speed_kmh": 50,
+    "vehicle_count": 2760,
+    "target_total_vehicles": 230,
+    "vehicle_count_per_hour": 2760,
+    "vehicle_count_mode": "user_input",
+    "duration": 300,
+    "seed": 42,
+    "density": "high",
+    "vehicle_types": [
+      "car",
+      "truck"
+    ],
+    "gui": true,
+    "gui_delay_ms": 120,
+    "keep_gui_open": true,
+    "show_scene_objects": false,
+    "cloud_distance_km": 20.0,
+    "fog_distance_km": 0.5,
+    "cloud_provider": "none",
+    "cloud_auto_upload": false,
+    "cloud_bucket": "",
+    "cloud_container": "",
+    "cloud_connection_string": ""
+  }
+}

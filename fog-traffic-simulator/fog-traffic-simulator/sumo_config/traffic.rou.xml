@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicle types -->
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="50" color="1,0.8,0" guiShape="passenger" />
+    <vType id="truck" accel="1.2" decel="3.5" sigma="0.3" length="14" minGap="3.5" maxSpeed="30" color="0.6,0.4,0.2" guiShape="truck" />
+    <!-- 3×3 grid routes -->
+    <route id="r_LR_row0" edges="A0B0 B0C0" />
+    <route id="r_RL_row0" edges="C0B0 B0A0" />
+    <route id="r_LR_row1" edges="A1B1 B1C1" />
+    <route id="r_RL_row1" edges="C1B1 B1A1" />
+    <route id="r_LR_row2" edges="A2B2 B2C2" />
+    <route id="r_RL_row2" edges="C2B2 B2A2" />
+    <route id="r_BT_col0" edges="A0A1 A1A2" />
+    <route id="r_TB_col0" edges="A2A1 A1A0" />
+    <route id="r_BT_col1" edges="B0B1 B1B2" />
+    <route id="r_TB_col1" edges="B2B1 B1B0" />
+    <route id="r_BT_col2" edges="C0C1 C1C2" />
+    <route id="r_TB_col2" edges="C2C1 C1C0" />
+    <route id="r_diag_NE" edges="A0B0 B0B1 B1C1" />
+    <route id="r_diag_SW" edges="C1B1 B1B0 B0A0" />
+    <route id="r_loop_cw" edges="A0B0 B0B1 B1A1 A1A0" />
+    <route id="r_loop_ccw" edges="A0A1 A1B1 B1B0 B0A0" />
+    <!-- MAIN period (0-300s) -->
+    <flow id="main_car_0" route="r_LR_row0" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_1" route="r_RL_row0" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_2" route="r_LR_row1" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_3" route="r_RL_row1" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_4" route="r_LR_row2" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_5" route="r_RL_row2" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_6" route="r_BT_col0" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_7" route="r_TB_col0" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_8" route="r_BT_col1" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_9" route="r_TB_col1" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_10" route="r_BT_col2" type="car" begin="0" end="300" vehsPerHour="263" departLane="best" departSpeed="max" />
+    <flow id="main_car_11" route="r_TB_col2" type="car" begin="0" end="300" vehsPerHour="262" departLane="best" departSpeed="max" />
+    <flow id="main_car_12" route="r_diag_NE" type="car" begin="0" end="300" vehsPerHour="262" departLane="best" departSpeed="max" />
+    <flow id="main_car_13" route="r_diag_SW" type="car" begin="0" end="300" vehsPerHour="262" departLane="best" departSpeed="max" />
+    <flow id="main_car_14" route="r_loop_cw" type="car" begin="0" end="300" vehsPerHour="262" departLane="best" departSpeed="max" />
+    <flow id="main_car_15" route="r_loop_ccw" type="car" begin="0" end="300" vehsPerHour="262" departLane="best" departSpeed="max" />
+    <flow id="main_truck_16" route="r_LR_row0" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_17" route="r_RL_row0" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_18" route="r_LR_row1" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_19" route="r_RL_row1" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_20" route="r_LR_row2" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_21" route="r_RL_row2" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_22" route="r_BT_col0" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_23" route="r_TB_col0" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_24" route="r_BT_col1" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_25" route="r_TB_col1" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_26" route="r_BT_col2" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_27" route="r_TB_col2" type="truck" begin="0" end="300" vehsPerHour="48" departLane="best" departSpeed="max" />
+    <flow id="main_truck_28" route="r_diag_NE" type="truck" begin="0" end="300" vehsPerHour="47" departLane="best" departSpeed="max" />
+    <flow id="main_truck_29" route="r_diag_SW" type="truck" begin="0" end="300" vehsPerHour="47" departLane="best" departSpeed="max" />
+    <flow id="main_truck_30" route="r_loop_cw" type="truck" begin="0" end="300" vehsPerHour="47" departLane="best" departSpeed="max" />
+    <flow id="main_truck_31" route="r_loop_ccw" type="truck" begin="0" end="300" vehsPerHour="47" departLane="best" departSpeed="max" />
+</routes>

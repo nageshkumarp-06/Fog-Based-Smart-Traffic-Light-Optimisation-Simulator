@@ -1,0 +1,92 @@
+﻿.\venv\Scripts\python.
+exe : 2026-02-24 
+15:24:25,171  Loading 
+simulation data...
+At line:1 char:1
++ .\venv\Scripts\pytho
+n.exe 
+analysis/analyse.py 
+2>&1 | Out-File 
+"logs\a ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (2026-02-24   
+  15:2...ulation d    
+ata...:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+2026-02-24 
+15:24:25,275  
+Generating charts...
+2026-02-24 
+15:24:25,572    
+Saved: C:\Users\nikith
+a\.gemini\antigravity\
+scratch\fog-traffic-si
+mulator\analysis\outpu
+t\waiting_over_time.pn
+g
+2026-02-24 
+15:24:25,678    
+Saved: C:\Users\nikith
+a\.gemini\antigravity\
+scratch\fog-traffic-si
+mulator\analysis\outpu
+t\speed_comparison.png
+2026-02-24 
+15:24:25,787    
+Saved: C:\Users\nikith
+a\.gemini\antigravity\
+scratch\fog-traffic-si
+mulator\analysis\outpu
+t\latency_comparison.p
+ng
+2026-02-24 
+15:24:25,942    
+Saved: C:\Users\nikith
+a\.gemini\antigravity\
+scratch\fog-traffic-si
+mulator\analysis\outpu
+t\congestion_heatmap.p
+ng
+2026-02-24 
+15:24:25,948  Report 
+saved ΓåÆ C:\Users\nik
+itha\.gemini\antigravi
+ty\scratch\fog-traffic
+-simulator\analysis\ou
+tput\report.json
+2026-02-24 
+15:24:25,949  
+All outputs in: C:\Use
+rs\nikitha\.gemini\ant
+igravity\scratch\fog-t
+raffic-simulator\analy
+sis\output
+
+=======================================================
+  FOG vs CLOUD ΓÇö SIMULATION RESULTS SUMMARY
+=======================================================
+
+  [CLOUD]
+    Avg Waiting Vehicles : 0.0
+    Max Waiting Vehicles : 0
+    Avg Vehicle Speed    : 12.25 m/s
+
+  [FOG]
+    Avg Waiting Vehicles : 0.0
+    Max Waiting Vehicles : 0
+    Avg Vehicle Speed    : 12.25 m/s
+
+  LATENCY COMPARISON
+    Fog avg latency   : 6.293 ms
+    Cloud avg latency : 400.0 ms
+    Reduction         : 98.4%
+
+=======================================================

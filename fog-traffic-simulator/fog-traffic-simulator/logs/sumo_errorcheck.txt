@@ -1,0 +1,5 @@
+Error: attribute 'dartSpeed' is not declared for element 'flow'
+ In file 'sumo_config/traffic.rou.xml'
+ At line/column 95/144.
+
+Quitting (on error).
